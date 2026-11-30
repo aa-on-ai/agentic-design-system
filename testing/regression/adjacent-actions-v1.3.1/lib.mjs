@@ -45,12 +45,12 @@ export function behaviorDigest(root = repoRoot) {
 // scrub-only change when both sides are identical after this normalization.
 export function normalizeLocalPaths(text) {
   return text
-    .replace(/file:\/\/\/Users\/moltbot\/clawd\/\.?worktrees\/[^/"\s`)]+/g, 'file://<repo>')
-    .replace(/\/Users\/moltbot\/clawd\/\.?worktrees\/[^/"\s`)]+/g, '<repo>')
-    .replace(/file:\/\/\/Users\/moltbot\/clawd/g, 'file://<workspace>')
-    .replace(/\/Users\/moltbot\/clawd/g, '<workspace>')
-    .replace(/file:\/\/\/Users\/moltbot/g, 'file://<home>')
-    .replace(/\/Users\/moltbot/g, '<home>')
+    .replace(/file:\/\/\/Users\/[\w.-]+\/clawd\/\.?worktrees\/[^/"\s`)]+/g, 'file://<repo>')
+    .replace(/\/Users\/[\w.-]+\/clawd\/\.?worktrees\/[^/"\s`)]+/g, '<repo>')
+    .replace(/file:\/\/\/Users\/[\w.-]+\/clawd/g, 'file://<workspace>')
+    .replace(/\/Users\/[\w.-]+\/clawd/g, '<workspace>')
+    .replace(/file:\/\/\/Users\/[\w.-]+/g, 'file://<home>')
+    .replace(/\/Users\/[\w.-]+/g, '<home>')
     .replace(/file:\/\/\/home\/user\/agentic-design-system/g, 'file://<repo>')
     .replace(/\/home\/user\/agentic-design-system/g, '<repo>');
 }
