@@ -43,6 +43,8 @@ never rules (unless a documented project decision or explicit user choice sets o
 and report the conflict; accessibility rules cannot be set aside) or failed required accessibility,
 layout, semantic, interaction, or modal evidence.
 
+Before committing evidence, reports, or fixtures, run `npm run check:local-paths`; tracked files must not contain absolute home-directory paths (use repo-relative paths or `<repo>`/`<workspace>`/`<home>`).
+
 ## Specialist suite
 
 The orchestrator loads specialist guidance only when the task needs it: reference-led work,
