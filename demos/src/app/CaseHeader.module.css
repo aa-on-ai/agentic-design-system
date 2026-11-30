@@ -1,0 +1,144 @@
+/* Mirrors the homepage header (DesignPractice.module.css) in its light palette. */
+.header {
+  position: relative;
+  z-index: 10;
+  background: #f1f1f0;
+  border-bottom: 1px solid #d5d3d7;
+  color: #232426;
+  color-scheme: light;
+  font-family: var(--font-body-face, "DM Sans"), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1440px;
+  min-height: 80px;
+  margin: 0 auto;
+  padding: 0 56px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 48px;
+  min-height: 48px;
+  color: #232426;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-width: 0;
+}
+
+.case {
+  color: #5c5d64;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.switch {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid #d5d3d7;
+  border-radius: 999px;
+  background: #e2e3e5;
+}
+
+.switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  min-width: 48px;
+  padding: 0 18px;
+  border-radius: 999px;
+  color: #232426;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.switch a[aria-current="page"] {
+  background: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 2px rgba(30, 25, 35, 0.09);
+  font-weight: 600;
+}
+
+.start {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: #232426;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header a:focus-visible {
+  outline: 3px solid #b52e46;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .start:hover,
+  .brand:hover span {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+
+  .switch a:not([aria-current="page"]):hover {
+    background: rgba(255, 255, 255, 0.55);
+  }
+}
+
+@media (max-width: 860px) {
+  .case {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .inner {
+    min-height: 72px;
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .start {
+    display: none;
+  }
+
+  /* Keep the brand name for screen readers when only the mark shows. */
+  .brand span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .switch a {
+    padding: 0 16px;
+  }
+}

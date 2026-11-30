@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CaseHeader } from "../CaseHeader";
 
 export const metadata: Metadata = {
   robots: {
@@ -12,5 +13,10 @@ export default function BeforeFixtureLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return children;
+  return (
+    <>
+      <CaseHeader />
+      {children}
+    </>
+  );
 }
