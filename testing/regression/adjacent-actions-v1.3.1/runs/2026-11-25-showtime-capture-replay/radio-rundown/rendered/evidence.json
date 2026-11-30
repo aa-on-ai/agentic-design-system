@@ -1,6 +1,6 @@
 {
   "evidenceFormat": 2,
-  "url": "file:///home/user/agentic-design-system/testing/regression/adjacent-actions-v1.3.1/runs/2026-11-25-showtime-capture-replay/radio-rundown/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-11-25-showtime-capture-replay/radio-rundown/artifact/index.html",
   "stateSource": "state-hash",
   "capturedStates": [
     "default",

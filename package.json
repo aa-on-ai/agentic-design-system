@@ -8,6 +8,7 @@
     "install:matrix": "testing/install-matrix.sh",
     "install:hermes-discovery": "testing/hermes-discovery-smoke.sh",
     "release:metadata": "node testing/check-release-metadata.mjs",
+    "check:local-paths": "node ci/check-no-local-paths.mjs",
     "release:check": "testing/release-check.sh",
     "render-eval:smoke": "node testing/render-eval-smoke.mjs",
     "render-eval:fixture": "node testing/render-eval.mjs --fixture",

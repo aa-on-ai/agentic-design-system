@@ -20,7 +20,7 @@ The restrictive state is explicit in words, symbol, native behavior, and visual 
 
 ## Verification commands and results
 
-Source pre-flight, run from `/Users/moltbot/clawd`:
+Source pre-flight, run from `<workspace>`:
 
 ```bash
 python3 projects/agentic-design-system/.worktrees/v1.3.1-expanded-benchmark-source/skills/design-review/scripts/anti-pattern-check.py memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/kitchen-pass/artifact/index.html
@@ -37,7 +37,7 @@ Results:
 Exact release capture:
 
 ```bash
-node projects/agentic-design-system/.worktrees/v1.3.1-expanded-benchmark-source/skills/design-review/scripts/capture.mjs "file:///Users/moltbot/clawd/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/kitchen-pass/artifact/index.html" --states default,loading,empty,error --breakpoints 390x844,1280x800 --out memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/kitchen-pass/iteration-1/evidence --selectors "h1,.feed-status,#fireCourse,#callStation"
+node projects/agentic-design-system/.worktrees/v1.3.1-expanded-benchmark-source/skills/design-review/scripts/capture.mjs "file://<workspace>/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/kitchen-pass/artifact/index.html" --states default,loading,empty,error --breakpoints 390x844,1280x800 --out memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/kitchen-pass/iteration-1/evidence --selectors "h1,.feed-status,#fireCourse,#callStation"
 ```
 
 Rendered results from `evidence/evidence.json`:

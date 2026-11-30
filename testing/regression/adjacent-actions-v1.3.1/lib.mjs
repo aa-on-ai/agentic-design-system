@@ -38,3 +38,19 @@ export function behaviorDigest(root = repoRoot) {
   }
   return { digest: digest.digest('hex'), files };
 }
+
+// Machine-local absolute paths were scrubbed from committed evidence (see ci/check-no-local-paths.mjs).
+// Placeholder convention: <repo> (a repo checkout/worktree root), <workspace> (the author's agent
+// workspace), <home> (any other home directory). The frozen-baseline gate treats a change as a
+// scrub-only change when both sides are identical after this normalization.
+export function normalizeLocalPaths(text) {
+  return text
+    .replace(/file:\/\/\/Users\/[\w.-]+\/clawd\/\.?worktrees\/[^/"\s`)]+/g, 'file://<repo>')
+    .replace(/\/Users\/[\w.-]+\/clawd\/\.?worktrees\/[^/"\s`)]+/g, '<repo>')
+    .replace(/file:\/\/\/Users\/[\w.-]+\/clawd/g, 'file://<workspace>')
+    .replace(/\/Users\/[\w.-]+\/clawd/g, '<workspace>')
+    .replace(/file:\/\/\/Users\/[\w.-]+/g, 'file://<home>')
+    .replace(/\/Users\/[\w.-]+/g, '<home>')
+    .replace(/file:\/\/\/home\/user\/agentic-design-system/g, 'file://<repo>')
+    .replace(/\/home\/user\/agentic-design-system/g, '<repo>');
+}

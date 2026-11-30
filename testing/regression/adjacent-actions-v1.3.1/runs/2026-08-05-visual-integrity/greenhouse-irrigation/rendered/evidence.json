@@ -1,5 +1,5 @@
 {
-  "url": "file:///Users/moltbot/clawd/worktrees/ads-typography-readability/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",
@@ -394,10 +394,10 @@
     "generatedBy": "compare.mjs",
     "toolVersion": "0.4.0",
     "schemaVersion": 1,
-    "baselineDir": "/Users/moltbot/clawd/worktrees/ads-typography-readability/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-26-ads-mcp-v0-2-1/greenhouse-irrigation/rendered",
-    "candidateDir": "/Users/moltbot/clawd/worktrees/ads-typography-readability/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/rendered",
-    "baselineUrl": "file:///Users/moltbot/clawd/worktrees/ads-mcp-v0.2.1/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-26-ads-mcp-v0-2-1/greenhouse-irrigation/artifact/index.html",
-    "candidateUrl": "file:///Users/moltbot/clawd/worktrees/ads-typography-readability/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/artifact/index.html",
+    "baselineDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-26-ads-mcp-v0-2-1/greenhouse-irrigation/rendered",
+    "candidateDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/rendered",
+    "baselineUrl": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-26-ads-mcp-v0-2-1/greenhouse-irrigation/artifact/index.html",
+    "candidateUrl": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/artifact/index.html",
     "pixelmatchThreshold": 0,
     "pixelmatchIncludeAA": true,
     "pairsCompared": 8,
@@ -565,6 +565,6 @@
       "incomparableCount": 0,
       "passed": true
     },
-    "outDir": "/Users/moltbot/clawd/worktrees/ads-typography-readability/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/rendered/comparison"
+    "outDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-05-visual-integrity/greenhouse-irrigation/rendered/comparison"
   }
 }

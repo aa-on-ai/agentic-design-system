@@ -4,7 +4,7 @@
   "schemaVersion": 1,
   "baselineDir": "/private/tmp/ads-challenger-integration.fRV7Xe/repo/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-18-foundation-v2/greenhouse-irrigation/rendered",
   "candidateDir": "/private/tmp/ads-challenger-integration.fRV7Xe/repo/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-challenger-contracts/greenhouse-irrigation/rendered",
-  "baselineUrl": "file:///Users/moltbot/clawd/.tmp/ads-foundation-20260818/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-18-foundation-v2/greenhouse-irrigation/artifact/index.html",
+  "baselineUrl": "file://<workspace>/.tmp/ads-foundation-20260818/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-18-foundation-v2/greenhouse-irrigation/artifact/index.html",
   "candidateUrl": "file:///private/tmp/ads-challenger-integration.fRV7Xe/repo/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-challenger-contracts/greenhouse-irrigation/artifact/index.html",
   "pixelmatchThreshold": 0,
   "pixelmatchIncludeAA": true,

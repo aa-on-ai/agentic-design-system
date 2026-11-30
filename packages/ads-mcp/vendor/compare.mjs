@@ -64,6 +64,29 @@ const TOOL_VERSION = '0.4.0'; // bump when metrics/semantics change
 const SCHEMA_VERSION = 1; // comparison.json shape version
 const DEFAULT_PIXELMATCH_THRESHOLD = 0.1; // "visibly changed": pixelmatch's perceptual default
 
+// Evidence written to disk must not embed machine-specific absolute paths. Paths inside the
+// working directory become cwd-relative (posix separators); anything else is reduced to
+// "<external>/<basename>". file: URLs get the same treatment, as file://<cwd-relative path>.
+function portablePath(value) {
+  if (typeof value !== 'string' || !path.isAbsolute(value)) return value;
+  const rel = path.relative(process.cwd(), value);
+  if (rel === '') return '.';
+  if (rel.startsWith('..') || path.isAbsolute(rel)) return `<external>/${path.basename(value)}`;
+  return rel.split(path.sep).join('/');
+}
+
+function portableUrl(value) {
+  if (!value) return null;
+  if (typeof value === 'string' && value.startsWith('file://')) {
+    try {
+      return `file://${portablePath(fileURLToPath(value))}`;
+    } catch {
+      return value;
+    }
+  }
+  return value;
+}
+
 function parseArgs(argv) {
   const args = argv.slice(2);
   if (args.length < 2 || args[0].startsWith('-') || args[1].startsWith('-')) {
@@ -283,10 +306,10 @@ async function main() {
     generatedBy: 'compare.mjs',
     toolVersion: TOOL_VERSION,
     schemaVersion: SCHEMA_VERSION,
-    baselineDir: opts.baselineDir,
-    candidateDir: opts.candidateDir,
-    baselineUrl: baseline.url || null,
-    candidateUrl: candidate.url || null,
+    baselineDir: portablePath(opts.baselineDir),
+    candidateDir: portablePath(opts.candidateDir),
+    baselineUrl: portableUrl(baseline.url),
+    candidateUrl: portableUrl(candidate.url),
     // per-pixel color tolerance used for this run. 0.1 (default) = "visibly changed"
     // semantics; 0 = strict fidelity mode where any numeric color drift registers,
     // including pixels pixelmatch classifies as anti-aliasing.
@@ -323,7 +346,7 @@ async function main() {
   try {
     const candEvidencePath = path.join(opts.candidateDir, 'evidence.json');
     const candEvidence = JSON.parse(await fs.readFile(candEvidencePath, 'utf8'));
-    candEvidence.comparison = { ...summary, outDir };
+    candEvidence.comparison = { ...summary, outDir: portablePath(outDir) };
     await fs.writeFile(candEvidencePath, `${JSON.stringify(candEvidence, null, 2)}\n`, 'utf8');
   } catch (e) {
     console.error(`warning: could not inject comparison into candidate evidence.json: ${e?.message || e}`);

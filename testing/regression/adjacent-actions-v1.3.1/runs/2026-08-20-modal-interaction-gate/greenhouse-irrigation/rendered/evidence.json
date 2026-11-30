@@ -1,6 +1,6 @@
 {
   "evidenceFormat": 2,
-  "url": "file:///Users/moltbot/clawd/.worktrees/ads-modal-completion-gate/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",
@@ -610,10 +610,10 @@
     "generatedBy": "compare.mjs",
     "toolVersion": "0.4.0",
     "schemaVersion": 1,
-    "baselineDir": "/Users/moltbot/clawd/.worktrees/ads-modal-completion-gate/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-challenger-contracts/greenhouse-irrigation/rendered",
-    "candidateDir": "/Users/moltbot/clawd/.worktrees/ads-modal-completion-gate/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/rendered",
+    "baselineDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-challenger-contracts/greenhouse-irrigation/rendered",
+    "candidateDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/rendered",
     "baselineUrl": "file:///private/tmp/ads-challenger-integration.fRV7Xe/repo/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-challenger-contracts/greenhouse-irrigation/artifact/index.html",
-    "candidateUrl": "file:///Users/moltbot/clawd/.worktrees/ads-modal-completion-gate/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/artifact/index.html",
+    "candidateUrl": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/artifact/index.html",
     "pixelmatchThreshold": 0,
     "pixelmatchIncludeAA": true,
     "pairsCompared": 8,
@@ -775,6 +775,6 @@
         "diffImage": "diff-loading-390x844.png"
       }
     ],
-    "outDir": "/Users/moltbot/clawd/.worktrees/ads-modal-completion-gate/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/rendered/comparison"
+    "outDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-20-modal-interaction-gate/greenhouse-irrigation/rendered/comparison"
   }
 }

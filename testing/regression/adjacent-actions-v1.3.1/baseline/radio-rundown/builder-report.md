@@ -83,7 +83,7 @@ Result: PASS with zero warnings.
 
 ```bash
 node projects/agentic-design-system/.worktrees/v1.3.1-expanded-benchmark-source/skills/design-review/scripts/capture.mjs \
-  "file:///Users/moltbot/clawd/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/radio-rundown/artifact/index.html" \
+  "file://<workspace>/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/radio-rundown/artifact/index.html" \
   --states default,loading,empty,error \
   --breakpoints 390x844,1280x800 \
   --selectors "h1,.state-banner,.live-board,button" \
