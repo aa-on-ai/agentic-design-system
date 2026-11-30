@@ -98,7 +98,7 @@ export default function McpPage() {
             ))}
           </ol>
           <p>
-            <Terminal size={15} aria-hidden="true" /> npx ads-mcp@0.3.0 --root
+            <Terminal size={15} aria-hidden="true" /> npx ads-mcp@0.3.1 --root
             /your/project
           </p>
         </aside>

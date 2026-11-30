@@ -24,7 +24,7 @@ const hostAcceptance = [
 ];
 
 const boundaries = [
-  <>Provision Chromium explicitly with <code>npx --yes ads-mcp@0.3.0 setup</code>.</>,
+  <>Provision Chromium explicitly with <code>npx --yes ads-mcp@0.3.1 setup</code>.</>,
   <>Allow every non-local render origin in the server configuration.</>,
   <>Without a configured visual judge, evaluation honestly stops at <code>needs_human</code>.</>,
 ];
@@ -68,7 +68,7 @@ export function ReleaseClose() {
           <section className="release-ledger" aria-labelledby="host-ledger-title">
             <header>
               <div>
-                <p>Local evidence server, version 0.3.0</p>
+                <p>Local evidence server, version 0.3.1</p>
                 <h3 id="host-ledger-title">Host acceptance, without the hand-waving.</h3>
               </div>
               <span>3 verified / 1 limited / 1 untested</span>
