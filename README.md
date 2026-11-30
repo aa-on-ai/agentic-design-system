@@ -159,8 +159,8 @@ See the [worked three-pass example](./docs/loop-demo/README.md), where the same 
 The independently runnable [`ads-mcp`](./packages/ads-mcp/README.md) package exposes the ADS evidence spine as three local stdio tools: `ads_render`, `ads_evaluate`, and `ads_trace`.
 
 ```bash
-npx --yes ads-mcp@0.3.1 setup
-npx --yes ads-mcp@0.3.1 --root /absolute/path/to/project
+npx --yes ads-mcp@0.3.0 setup
+npx --yes ads-mcp@0.3.0 --root /absolute/path/to/project
 ```
 
 It confines project files and run artifacts to the configured root and uses provider-neutral command adapters for optional visual judgment. Its MCP Registry name is `io.github.aa-on-ai/agentic-design-system`.
