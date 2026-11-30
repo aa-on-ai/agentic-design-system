@@ -1,5 +1,5 @@
 {
-  "url": "file:///Users/moltbot/clawd/worktrees/ads-public-hardening/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",
@@ -393,10 +393,10 @@
     "generatedBy": "compare.mjs",
     "toolVersion": "0.4.0",
     "schemaVersion": 1,
-    "baselineDir": "/Users/moltbot/clawd/worktrees/ads-public-hardening/testing/regression/adjacent-actions-v1.3.1/baseline/pawprint/rendered",
-    "candidateDir": "/Users/moltbot/clawd/worktrees/ads-public-hardening/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/rendered",
-    "baselineUrl": "file:///Users/moltbot/clawd/memory/artifacts/ads-v1.3.1-pawprint-regression-2026-07-19/artifact/index.html",
-    "candidateUrl": "file:///Users/moltbot/clawd/worktrees/ads-public-hardening/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/artifact/index.html",
+    "baselineDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/baseline/pawprint/rendered",
+    "candidateDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/rendered",
+    "baselineUrl": "file://<workspace>/memory/artifacts/ads-v1.3.1-pawprint-regression-2026-07-19/artifact/index.html",
+    "candidateUrl": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/artifact/index.html",
     "pixelmatchThreshold": 0.1,
     "pixelmatchIncludeAA": false,
     "pairsCompared": 8,
@@ -558,6 +558,6 @@
         "diffImage": "diff-loading-390x844.png"
       }
     ],
-    "outDir": "/Users/moltbot/clawd/worktrees/ads-public-hardening/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/rendered/comparison"
+    "outDir": "<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-07-20-public-hardening/pawprint/rendered/comparison"
   }
 }

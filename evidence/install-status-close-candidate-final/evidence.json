@@ -168,8 +168,8 @@
     "generatedBy": "compare.mjs",
     "toolVersion": "0.4.0",
     "schemaVersion": 1,
-    "baselineDir": "/Users/moltbot/clawd/worktrees/ads-install-status-close/evidence/install-status-close-baseline",
-    "candidateDir": "/Users/moltbot/clawd/worktrees/ads-install-status-close/evidence/install-status-close-candidate-final",
+    "baselineDir": "<repo>/evidence/install-status-close-baseline",
+    "candidateDir": "<repo>/evidence/install-status-close-candidate-final",
     "baselineUrl": "https://agentic-design-system.vercel.app/",
     "candidateUrl": "http://127.0.0.1:3028/",
     "pixelmatchThreshold": 0.1,
@@ -238,6 +238,6 @@
         "diffImage": "diff-default-768x900.png"
       }
     ],
-    "outDir": "/Users/moltbot/clawd/worktrees/ads-install-status-close/evidence/install-status-close-candidate-final/comparison"
+    "outDir": "<repo>/evidence/install-status-close-candidate-final/comparison"
   }
 }

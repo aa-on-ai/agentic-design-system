@@ -2,7 +2,7 @@
 
 ## Artifact state
 
-- Local worktree `/Users/moltbot/clawd/.tmp/ads-foundation-20260818`
+- Local worktree `<workspace>/.tmp/ads-foundation-20260818`
 - Branch `agent/ads-foundation-20260818`
 - Base commit `77ad47a1730fbe680a81744aec71125e03dd8805`
 - Not committed, pushed, merged, published, or deployed

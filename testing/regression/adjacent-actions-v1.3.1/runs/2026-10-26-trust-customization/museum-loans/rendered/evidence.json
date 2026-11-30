@@ -1,6 +1,6 @@
 {
   "evidenceFormat": 2,
-  "url": "file:///Users/moltbot/clawd/worktrees/ads-trust-20261026/testing/regression/adjacent-actions-v1.3.1/runs/2026-10-26-trust-customization/museum-loans/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-10-26-trust-customization/museum-loans/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",

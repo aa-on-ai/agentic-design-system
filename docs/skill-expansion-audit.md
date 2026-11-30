@@ -3,7 +3,7 @@
 **Date:** 2026-07-15
 **Branch audited:** `preview/assembly-line-homepage` (commit `6011abf`), worktree `.worktrees/concept-assembly-line`
 **Scope:** the 9-skill pack + routing, templates, workflows, scripts, presets, testing, CI, integrations; local skills under `~/.claude/skills/`; public skill ecosystem.
-**Method note:** the brief referenced `/Users/moltbot/clawd/skills/`; that path lives on another machine. The local analog `~/.claude/skills/` was inspected instead — it contains the full ADS pack plus the same non-pack skills (`prototype`, `improve-animations`, `review-animations`, `designer-mind`, `exploration-pr`, `apple-design`, `skill-distillery`, `hard-task-protocol`, `handoff`, `illo`).
+**Method note:** the brief referenced `<workspace>/skills/`; that path lives on another machine. The local analog `~/.claude/skills/` was inspected instead — it contains the full ADS pack plus the same non-pack skills (`prototype`, `improve-animations`, `review-animations`, `designer-mind`, `exploration-pr`, `apple-design`, `skill-distillery`, `hard-task-protocol`, `handoff`, `illo`).
 
 Throughout: **Observed** = verified in source. **Judgment** = my assessment.
 

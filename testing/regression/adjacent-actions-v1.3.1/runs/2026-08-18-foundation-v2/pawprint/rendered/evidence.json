@@ -1,6 +1,6 @@
 {
   "evidenceFormat": 2,
-  "url": "file:///Users/moltbot/clawd/.tmp/ads-foundation-20260818/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-18-foundation-v2/pawprint/artifact/index.html",
+  "url": "file://<workspace>/.tmp/ads-foundation-20260818/testing/regression/adjacent-actions-v1.3.1/runs/2026-08-18-foundation-v2/pawprint/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",

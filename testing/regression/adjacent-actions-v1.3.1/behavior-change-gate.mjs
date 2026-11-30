@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { behaviorDigest, isBehaviorPath, repoRoot, suite, suiteRoot } from './lib.mjs';
+import { behaviorDigest, isBehaviorPath, normalizeLocalPaths, repoRoot, suite, suiteRoot } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const valueAfter = (flag) => {
@@ -43,6 +43,35 @@ if (base && !/^0+$/.test(base)) {
   baseHasFrozenSuite = frozenSuiteAtBase.status === 0;
 }
 
+function showAt(ref, relativePath) {
+  const result = spawnSync('git', ['show', `${ref}:${relativePath}`], {
+    cwd: repoRoot,
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  return result.status === 0 ? result.stdout : null;
+}
+
+// A change that only replaces machine-local absolute paths with the <repo>/<workspace>/<home>
+// placeholders does not alter what was frozen. Content must be identical after normalization.
+function isPathScrubOnly(relativePath) {
+  const before = showAt(base, relativePath);
+  const after = showAt(head, relativePath);
+  if (before === null || after === null) return false;
+  if (relativePath === `${frozenRoot}/baseline.sha256`) {
+    const entries = (text) => new Map(text.trim().split('\n').map((line) => [line.slice(66), line]));
+    const was = entries(before);
+    const now = entries(after);
+    if (was.size !== now.size) return false;
+    for (const [file, line] of was) {
+      if (!now.has(file)) return false;
+      if (now.get(file) !== line && !isPathScrubOnly(`${frozenRoot}/${file}`)) return false;
+    }
+    return true;
+  }
+  return normalizeLocalPaths(before) === normalizeLocalPaths(after);
+}
+
 if (baseHasFrozenSuite) {
   const immutableFiles = changedFiles.filter(
     (relativePath) =>
@@ -52,7 +81,7 @@ if (baseHasFrozenSuite) {
         `${frozenRoot}/contract.md`,
         `${frozenRoot}/suite.json`,
       ].includes(relativePath),
-  );
+  ).filter((relativePath) => !isPathScrubOnly(relativePath));
   assert.deepEqual(
     immutableFiles,
     [],
@@ -66,7 +95,7 @@ if (baseHasFrozenSuite) {
     `${base}...${head}`,
     '--',
     `${frozenRoot}/runs/`,
-  ]);
+  ]).filter((relativePath) => !isPathScrubOnly(relativePath));
   assert.deepEqual(
     modifiedPriorRunFiles,
     [],

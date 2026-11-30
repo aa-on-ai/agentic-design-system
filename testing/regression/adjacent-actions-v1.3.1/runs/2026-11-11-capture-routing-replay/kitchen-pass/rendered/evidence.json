@@ -1,6 +1,6 @@
 {
   "evidenceFormat": 2,
-  "url": "file:///Users/moltbot/clawd/worktrees/ads-playground-20261111/testing/regression/adjacent-actions-v1.3.1/runs/2026-11-11-capture-routing-replay/kitchen-pass/artifact/index.html",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-11-11-capture-routing-replay/kitchen-pass/artifact/index.html",
   "capturedStates": [
     "default",
     "loading",

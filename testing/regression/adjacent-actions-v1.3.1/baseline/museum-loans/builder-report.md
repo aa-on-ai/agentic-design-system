@@ -44,7 +44,7 @@ Exact capture command:
 
 ```bash
 node projects/agentic-design-system/.worktrees/v1.3.1-expanded-benchmark-source/skills/design-review/scripts/capture.mjs \
-  "file:///Users/moltbot/clawd/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/museum-loans/artifact/index.html" \
+  "file://<workspace>/memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/museum-loans/artifact/index.html" \
   --states default,loading,empty,error \
   --breakpoints 390x844,1280x800 \
   --out memory/artifacts/ads-v1.3.1-expanded-benchmark-2026-07-19/museum-loans/iteration-2/evidence \
