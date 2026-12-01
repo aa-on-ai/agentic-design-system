@@ -171,6 +171,11 @@ node <skills-root>/agentic-design-system/scripts/run-capture.mjs "<running-route
   --states default,loading,empty,error --out evidence/<slug>
 ```
 
+Run `node <skills-root>/design-review/scripts/setup-capture.mjs --check` before the first CLI capture
+in a project. If it fails, report the missing piece and the setup command it prints rather than
+writing a substitute browser script; an alternate route must be named in the handoff with the
+checks it skipped.
+
 Each non-default state loads `<url>#state=<name>`, so `loading`, `empty` and `error` render only
 when the page handles that hash. Most client apps do not. Request a state through `--states` only
 when the page or a local preview supports the hash; otherwise reach the state through a real URL,

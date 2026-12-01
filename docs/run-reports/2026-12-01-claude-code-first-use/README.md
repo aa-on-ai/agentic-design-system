@@ -66,12 +66,26 @@
 - The homepage install steps and `llms.txt` now list screenshot setup as its own one-time step,
   with the path for each agent, instead of promising that the agent will ask.
 
+## Follow-up: readiness check added to the Prove step
+
+The orchestrator's Prove step and design-review now run `setup-capture.mjs --check` before the
+first CLI capture. If something is missing, they report the missing piece and the setup command
+instead of substituting a script, and they name any alternate route along with the checks it
+skipped. The frozen suite was replayed for the gate
+(`testing/regression/adjacent-actions-v1.3.1/runs/2026-12-01-capture-readiness-replay`): all
+40 screenshots, the rendered text and the gates match the prior run byte for byte.
+
+**Run 3** repeated run 1 exactly (install only, no screenshot setup) with the revised skills:
+
+- **Checked first:** the agent ran `setup-capture.mjs --check` before capturing, and it reported
+  Playwright missing.
+- **Set up and captured:** it ran the setup, which these test permissions allowed through `node`
+  and `npm`. It then captured the baseline and the candidate with ADS's `run-capture.mjs`.
+- **Said so:** its handoff named the two dev dependencies the setup added and how to revert them.
+- **Cost:** 71 turns, 10 min, $4.41.
+
 ## Not changed yet
 
-- **Run the readiness check before the first capture.** Moving `setup-capture.mjs --check` into
-  the orchestrator's Prove step, and requiring the agent to say so when it captures another way,
-  would close finding 2. It's a skill change, so it needs a new regression run packet under the
-  behavior-change gate.
 - **Short handoff.** Decide whether to enforce the 120-word limit or relax it (finding 3).
 
 ## Limits
