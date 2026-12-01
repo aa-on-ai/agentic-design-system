@@ -1,15 +1,53 @@
 # Agentic Design System
 
-> An open-source, repo-local design governance system for coding agents. ADS turns UI work into a brief, rendered browser evidence, a review packet, and decision provenance.
+> A design practice for coding agents. ADS is an open-source skill pack for Claude Code, Codex and Cursor. It runs in the user's own repository: the agent starts with who the screen is for, builds with the project's existing components and tokens, checks the real rendered result in a browser, and reports what is ready and what still needs a human's judgment.
 
-## Core pages
+ADS is not a hosted design agent, a component library or a UI generator. The agent does the work; the user keeps the final say.
 
-- [Home](https://agentic-design-system.vercel.app/): Product overview and one complete UI review loop.
-- [MCP lab](https://agentic-design-system.vercel.app/mcp): The local three-tool MCP contract and a verified run.
-- [MCP contract](https://agentic-design-system.vercel.app/mcp/contract.json): Machine-readable tool sequence, resources, and boundaries.
-- [Decision trace](https://agentic-design-system.vercel.app/trace/002): A rendered repair case with frozen evidence.
+## Install
 
-## Source
+Run from the project folder (Node.js 22.20 or newer), then start a new agent session so it picks up the skills:
 
-- [Repository](https://github.com/aa-on-ai/agentic-design-system): Skills, workflows, verification scripts, and documentation.
-- [ads-mcp package](https://github.com/aa-on-ai/agentic-design-system/tree/main/packages/ads-mcp): Local stdio MCP with web and SwiftUI render evidence plus explicit visual-judge adapters.
+- Claude Code: `npx skills add aa-on-ai/agentic-design-system --agent claude-code --copy --yes`
+- Codex: `npx skills add aa-on-ai/agentic-design-system --agent codex --copy --yes`
+- Cursor: `npx skills add aa-on-ai/agentic-design-system --agent cursor --copy --yes`
+
+The first screenshot capture may ask to set up a browser (Playwright Chromium).
+
+## First request
+
+A good first request names who the screen is for, what they need to get done, and what must stay:
+
+> Use the agentic-design-system skill. Our account settings page is for small-business owners who need to update billing and add teammates without calling support. Make saving and validation clear for them. Keep our components and visual identity, and show me the working result on desktop and mobile.
+
+## How it works
+
+One loop: understand → choose → work → prove → decide.
+
+- Understand: who it's for, the job they need done, the exact screen, and what must stay.
+- Choose: explore an open question, build an agreed change, or review what exists.
+- Work: build in the project with its components and tokens.
+- Prove: check the rendered result (states, breakpoints, accessibility, interaction), not the source or one screenshot.
+- Decide: say what is ready, what needs repair, what is blocked, and what needs a human's call.
+
+Ember is the evidence-reading companion that presents the review. It does not make the taste call.
+
+## Docs
+
+- [Install guide](https://github.com/aa-on-ai/agentic-design-system/blob/main/docs/INSTALL.md): quick start, verify, browser setup, per-agent notes.
+- [Orchestrator skill](https://github.com/aa-on-ai/agentic-design-system/blob/main/skills/agentic-design-system/SKILL.md): the entrypoint an agent follows.
+- [Philosophy](https://github.com/aa-on-ai/agentic-design-system/blob/main/PHILOSOPHY.md): why the loop works this way.
+- [Repository](https://github.com/aa-on-ai/agentic-design-system): skills, workflows, scripts and tests.
+- [Changelog](https://github.com/aa-on-ai/agentic-design-system/blob/main/CHANGELOG.md)
+
+## Examples
+
+Built before/after pairs. They show the difference ADS aims for; they are not a measured with-vs-without study. Add `#state=loading`, `#state=empty` or `#state=error` to an "after" link to see other states.
+
+- Pawprint dispatch: [before](https://agentic-design-system.vercel.app/before/pawprint), [after](https://agentic-design-system.vercel.app/after/pawprint)
+- Canopy weather: [before](https://agentic-design-system.vercel.app/before/canopy), [after](https://agentic-design-system.vercel.app/after/canopy)
+- Notion AI settings: [before](https://agentic-design-system.vercel.app/before/notion-ai-settings), [after](https://agentic-design-system.vercel.app/after/notion-ai-settings)
+
+## Optional
+
+- [ads-mcp](https://github.com/aa-on-ai/agentic-design-system/blob/main/packages/ads-mcp/README.md): an optional local MCP server for browser capture and evidence packets. The skill pack works without it.
