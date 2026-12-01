@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { CaseHeader } from "../CaseHeader";
 
-// Older system pages stay reachable by direct link but are kept out of search results.
+// The before/after examples stay reachable by direct link but are kept out of search results.
 export const metadata: Metadata = {
   robots: {
     index: false,
@@ -13,5 +14,10 @@ export default function HiddenSectionLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return children;
+  return (
+    <>
+      <CaseHeader />
+      {children}
+    </>
+  );
 }

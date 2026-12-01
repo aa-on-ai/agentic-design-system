@@ -6,9 +6,9 @@ import { SystemNav } from "./SystemNav";
 
 /*
  * Routes that use the system nav. Everything else, including the homepage and the 404,
- * renders its own homepage-style header. Add a prefix here when a new route needs the nav.
+ * renders its own homepage-style header (the before/after examples use CaseHeader). Add a prefix here when a new route needs the nav.
  */
-const SYSTEM_NAV_PREFIXES = ["/workbench", "/mcp", "/trace", "/before", "/after"];
+const SYSTEM_NAV_PREFIXES = ["/workbench", "/mcp", "/trace"];
 
 const usesSystemNav = (pathname: string | null) =>
   !!pathname && SYSTEM_NAV_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));

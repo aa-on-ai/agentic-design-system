@@ -37,7 +37,7 @@ try {
 
   await page.goto(`${route}#state=default`, { waitUntil: "networkidle" });
   const shellClearance = await page.evaluate(() => {
-    const systemNav = document.querySelector(".ads-system-nav");
+    const systemNav = document.querySelector("[data-ads-case-header]");
     const eyebrow = [...document.querySelectorAll("p")].find((element) => element.textContent?.trim() === "Pawprint admin");
     if (!systemNav || !eyebrow) throw new Error("missing Pawprint shell-clearance targets");
     const navRect = systemNav.getBoundingClientRect();
@@ -48,8 +48,8 @@ try {
     };
   });
   assert.ok(
-    shellClearance.eyebrowTop >= shellClearance.navBottom + 8,
-    `Pawprint content must clear the fixed system navigation by 8px, received ${JSON.stringify(shellClearance)}`,
+    shellClearance.eyebrowTop >= shellClearance.navBottom,
+    `Pawprint content must sit below the example header, received ${JSON.stringify(shellClearance)}`,
   );
 
   const visualContract = await page.locator("main").evaluate((main) => {
