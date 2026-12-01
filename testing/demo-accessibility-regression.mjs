@@ -291,8 +291,9 @@ const robotsResponse = await fetch(`${baseUrl}/robots.txt`);
 const robotsText = await robotsResponse.text();
 if (!robotsResponse.ok) {
   fail("robots.txt", `request returned ${robotsResponse.status}`);
-} else if (!/^Disallow: \/before\/$/m.test(robotsText)) {
-  fail("robots.txt", 'missing "Disallow: /before/"');
+} else if (/^Disallow: \/(before|after)\/?$/m.test(robotsText)) {
+  // The examples stay out of search through noindex; a Disallow would also block agents reading shared links.
+  fail("robots.txt", "must not disallow the before/after examples");
 }
 
 if (failures.length > 0) {
