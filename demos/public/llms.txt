@@ -12,7 +12,12 @@ Run from the project folder (Node.js 22.20 or newer), then start a new agent ses
 - Codex: `npx skills add aa-on-ai/agentic-design-system --agent codex --copy --yes`
 - Cursor: `npx skills add aa-on-ai/agentic-design-system --agent cursor --copy --yes`
 
-The first screenshot capture may ask to set up a browser (Playwright Chromium).
+Set up screenshots once per project, so the agent can check the real rendered page. It adds Playwright, @axe-core/playwright and Chromium (about 700 MB):
+
+- Claude Code: `node .claude/skills/design-review/scripts/setup-capture.mjs`
+- Codex or Cursor: `node .agents/skills/design-review/scripts/setup-capture.mjs`
+
+Add `--check` to see whether setup is already done.
 
 ## First request
 

@@ -16,6 +16,10 @@ type AgentId = (typeof AGENTS)[number]["id"];
 
 const commandFor = (agent: AgentId) => `npx skills add aa-on-ai/agentic-design-system --agent ${agent} --copy --yes`;
 
+// Claude Code installs into .claude/skills; Codex and Cursor share .agents/skills.
+const skillsRoot = (agent: AgentId) => (agent === "claude-code" ? ".claude/skills" : ".agents/skills");
+const setupCommandFor = (agent: AgentId) => `node ${skillsRoot(agent)}/design-review/scripts/setup-capture.mjs`;
+
 /** One install command per agent, so the homepage CTA lands on something a newcomer can run. */
 export function InstallSteps() {
   const [agent, setAgent] = useState<AgentId>("claude-code");
@@ -82,8 +86,25 @@ export function InstallSteps() {
 
       <ol className={styles["install-steps"]}>
         <li>Run it from your project folder. It needs Node 22.20 or newer.</li>
+        <li>
+          Set up screenshots once, so your agent can check the real page:{" "}
+          <code className={styles["setup-command"]}>
+            {/* Break only after slashes; each path piece stays whole. */}
+            {setupCommandFor(agent).split("/").map((part, index) => (
+              <Fragment key={index}>
+                {index > 0 ? (
+                  <>
+                    /<wbr />
+                  </>
+                ) : null}
+                <span className={styles["command-token"]}>{part}</span>
+              </Fragment>
+            ))}
+          </code>{" "}
+          It adds Playwright and a Chromium browser (about 700 MB).
+        </li>
         <li>Start a new {agentLabel} session so it picks up the skills.</li>
-        <li>Ask for one real change, like the example request. The first run may ask to set up a browser for screenshots.</li>
+        <li>Ask for one real change, like the example request.</li>
       </ol>
 
       <a className={styles["mcp-link"]} href={INSTALL_GUIDE_URL}>
