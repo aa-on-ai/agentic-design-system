@@ -110,6 +110,14 @@ changes in the actual browser against matched baseline/reference captures; exerc
 in the target desktop and mobile/WebKit surface when applicable. A screenshot cannot prove motion,
 keyboard handling, or returning to the prior context. Missing required access means unverified.
 
+Before the first CLI capture in a project, run
+`node <skills-root>/design-review/scripts/setup-capture.mjs --check` from the project root. If it
+reports something missing, tell the user the exact missing piece and the setup command it prints,
+and apply the host's normal permissions before installing anything. Do not replace ADS capture with
+an ad-hoc browser script. Continue work that does not need capture, and keep the result unverified
+until capture runs. If the work is proven another way, say so in the handoff and name the ADS checks
+that did not run.
+
 [Capture routing](../design-review/references/capture-routing.md) selects the existing MCP when
 actually available, otherwise the CLI fallback, without duplicate captures or implicit paid judgment.
 [design-review](../design-review/SKILL.md) owns capture instructions and the distinction between
