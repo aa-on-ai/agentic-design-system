@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
-import { mkdtemp } from 'node:fs/promises';
+import { mkdtemp, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { HELP, parseServerConfig } from '../config.js';
 
 test('CLI config requires explicit provider/model metadata and absolute command paths', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-config-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-config-')));
   await assert.rejects(
     parseServerConfig(['--root', root, '--judge-command', process.execPath]),
     /must be configured together/,
@@ -31,7 +31,7 @@ test('CLI config requires explicit provider/model metadata and absolute command 
 });
 
 test('CLI config preserves explicit adapter arguments and deduplicated detector receipts', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-config-valid-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-config-valid-')));
   const config = await parseServerConfig([
     '--root',
     root,

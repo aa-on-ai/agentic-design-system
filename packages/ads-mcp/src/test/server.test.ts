@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
-import { mkdtemp, mkdir, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -51,8 +51,8 @@ const fakeCapture: CaptureRunner = async ({ states, viewports, outDir, url }) =>
   })}\n`);
 };
 
-test('MCP initialize and tools/list keep the stable three-tool surface in v0.3.0', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-server-'));
+test('MCP initialize and tools/list keep the stable three-tool surface in v0.3.1', async () => {
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-server-')));
   const service = await AdsService.create({
     root,
     runsDir: '.ads/runs',
@@ -98,7 +98,7 @@ test('MCP initialize and tools/list keep the stable three-tool surface in v0.3.0
 });
 
 test('URL-only runs without provenance return one actionable trace-not-applicable error', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-url-only-trace-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-url-only-trace-')));
   const service = await AdsService.create({
     root,
     runsDir: '.ads/runs',
@@ -171,7 +171,7 @@ test('URL-only runs without provenance return one actionable trace-not-applicabl
 });
 
 async function runCompiledStdioSequence(era: 'legacy' | 'modern'): Promise<void> {
-  const root = await mkdtemp(path.join(os.tmpdir(), `ads-stdio-${era}-`));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), `ads-stdio-${era}-`)));
   await Promise.all([
     mkdir(path.join(root, 'skills', 'design-review'), { recursive: true }),
     mkdir(path.join(root, 'src'), { recursive: true }),
@@ -294,7 +294,7 @@ test('compiled stdio binary completes the full sequence through modern server/di
 });
 
 test('a real MCP client completes render, evaluate, trace, and resource reads', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-client-sequence-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-client-sequence-')));
   await Promise.all([
     mkdir(path.join(root, 'skills', 'design-review'), { recursive: true }),
     mkdir(path.join(root, 'src'), { recursive: true }),
@@ -374,7 +374,7 @@ test('a real MCP client completes render, evaluate, trace, and resource reads', 
 });
 
 test('run handles recover across fresh server and service instances without MCP session state', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-stateless-recovery-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-stateless-recovery-')));
   await Promise.all([
     mkdir(path.join(root, 'skills', 'design-review'), { recursive: true }),
     mkdir(path.join(root, 'src'), { recursive: true }),
