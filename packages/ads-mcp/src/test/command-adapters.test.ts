@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, writeFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { CommandSwiftUiRenderer, CommandVisualJudge } from '../command-adapters.js';
 
 test('command visual judge exchanges one bounded JSON request and typed response without a shell', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-judge-command-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-judge-command-')));
   const script = path.join(root, 'judge.mjs');
   await writeFile(script, `
 let input = "";
@@ -50,7 +50,7 @@ process.stdout.write(JSON.stringify({
 });
 
 test('command SwiftUI renderer writes evidence into the caller-owned run directory', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-swiftui-command-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-swiftui-command-')));
   const script = path.join(root, 'swiftui.mjs');
   const outDir = path.join(root, 'evidence');
   await writeFile(script, `
@@ -94,7 +94,7 @@ process.stdout.write(JSON.stringify({ status: "complete" }));
 });
 
 test('command adapters reject invalid or unbounded protocol output', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-command-invalid-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-command-invalid-')));
   const script = path.join(root, 'invalid.mjs');
   await writeFile(script, 'process.stdout.write("not-json");\n');
   const judge = new CommandVisualJudge({

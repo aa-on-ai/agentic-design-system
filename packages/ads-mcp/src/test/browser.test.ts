@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
-import { mkdtemp, mkdir, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -47,7 +47,7 @@ async function startFixtureServer() {
 }
 
 test('real Chromium URL capture clears authoritative rendered gates', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-browser-url-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-browser-url-')));
   const fixture = await startFixtureServer();
   try {
     let received: VisualJudgeRequest | undefined;
@@ -135,7 +135,7 @@ test('real Chromium URL capture clears authoritative rendered gates', async () =
 });
 
 test('real TSX component target is bundled, localhost-served, captured, and traced as an artifact', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-browser-component-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-browser-component-')));
   await mkdir(path.join(root, 'src'), { recursive: true });
   await writeFile(path.join(root, 'src', 'Fixture.tsx'), `
 export default function Fixture() {

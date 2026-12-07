@@ -15,7 +15,7 @@ import {
 } from '../security.js';
 
 test('root confinement rejects traversal and symlink escapes', async () => {
-  const base = await mkdtemp(path.join(os.tmpdir(), 'ads-security-'));
+  const base = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-security-')));
   const rootInput = path.join(base, 'root');
   const outside = path.join(base, 'outside.txt');
   const outsideDirectory = path.join(base, 'outside-directory');
@@ -51,7 +51,7 @@ test('receipt URLs redact common secret query parameters', () => {
 });
 
 test('SwiftUI project paths may be confined directories while adapter executables must be absolute files', async () => {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-security-swiftui-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-security-swiftui-')));
   await mkdir(path.join(root, 'App.xcodeproj'), { recursive: true });
   assert.equal(await resolvePathInside(root, 'App.xcodeproj'), path.join(root, 'App.xcodeproj'));
   assert.equal(await canonicalExecutable(process.execPath), await realpath(process.execPath));

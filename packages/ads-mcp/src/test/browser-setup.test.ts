@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, rm, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -11,7 +11,7 @@ import { AdsService } from '../service.js';
 const execFileAsync = promisify(execFile);
 
 test('doctor reports an explicit setup path when Chromium is absent', async () => {
-  const browserRoot = await mkdtemp(path.join(os.tmpdir(), 'ads-browser-missing-'));
+  const browserRoot = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-browser-missing-')));
   const cli = fileURLToPath(new URL('../cli.js', import.meta.url));
   try {
     await assert.rejects(
@@ -37,8 +37,8 @@ test('doctor reports an explicit setup path when Chromium is absent', async () =
 });
 
 test('a missing browser preserves a blocked run with an actionable setup command', async () => {
-  const projectRoot = await mkdtemp(path.join(os.tmpdir(), 'ads-browser-blocked-project-'));
-  const browserRoot = await mkdtemp(path.join(os.tmpdir(), 'ads-browser-blocked-runtime-'));
+  const projectRoot = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-browser-blocked-project-')));
+  const browserRoot = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-browser-blocked-runtime-')));
   const priorBrowserRoot = process.env.PLAYWRIGHT_BROWSERS_PATH;
   process.env.PLAYWRIGHT_BROWSERS_PATH = browserRoot;
   try {

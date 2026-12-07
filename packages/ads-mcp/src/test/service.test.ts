@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, writeFile, unlink, symlink } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, writeFile, unlink, symlink, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -64,7 +64,7 @@ const unverifiedModalCapture: CaptureRunner = async (input) => {
 };
 
 async function fixture(timeoutMs = 2_000) {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'ads-service-'));
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-service-')));
   await Promise.all([
     mkdir(path.join(root, 'skills', 'design-review'), { recursive: true }),
     mkdir(path.join(root, 'src'), { recursive: true }),
@@ -516,7 +516,7 @@ test('judge context source opt-in validates recorded hashes and bounds before in
     if (scenario === 'changed') await writeFile(path.join(root, 'brief.md'), 'changed after render');
     if (scenario === 'deleted') await unlink(path.join(root, 'brief.md'));
     if (scenario === 'symlink') {
-      const outside = path.join(await mkdtemp(path.join(os.tmpdir(), 'ads-outside-')), 'brief.md');
+      const outside = path.join(await realpath(await mkdtemp(path.join(os.tmpdir(), 'ads-outside-'))), 'brief.md');
       await writeFile(outside, await readFile(path.join(root, 'brief.md')));
       await unlink(path.join(root, 'brief.md'));
       await symlink(outside, path.join(root, 'brief.md'));
