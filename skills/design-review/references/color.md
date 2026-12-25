@@ -1,7 +1,7 @@
 # Color Reference
 
 ## Core Rules
-- Restraint means one clear color decision, not no color. When a new product has no brand yet, choose one color and give it one or two large, meaningful places, such as the header or the recommended option.
+- Restraint means one clear color decision, not no color. When a new product has no brand yet, choose one color that fits what the product is, and give it one or two large, meaningful places.
 - Color is a scalpel, not confetti.
 - Most product surfaces need one accent color, not a rainbow pretending to be a system.
 - The screen should still work in grayscale. Color should improve hierarchy, not carry it alone.

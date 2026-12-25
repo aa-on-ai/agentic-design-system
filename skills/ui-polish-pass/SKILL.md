@@ -76,7 +76,6 @@ Every interactive primitive defines enabled, hover, focus-visible, pressed, sele
 
 - Use a visible focus indicator with at least a 2px perimeter-equivalent area and a 3:1 change of contrast. Prefer a two-color ring when surfaces vary.
 - Hover cannot reveal the only available action or explanation.
-- On the opening view, show the main action the request names. Do not leave it only behind an arrow or a closed panel when there is room for it.
 - Pressed and busy states acknowledge input immediately without moving surrounding layout.
 - Selection, status, and validation cannot rely on color alone.
 - If a disabled control's reason matters, explain it in persistent nearby copy. Do not rely on a tooltip that requires focusing the disabled control.
