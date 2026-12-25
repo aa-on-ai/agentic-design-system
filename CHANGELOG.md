@@ -18,8 +18,8 @@ All notable changes to Agentic Design System are recorded here.
 - Foundation v2 never rules yield to a cited project decision or explicit user choice, which is
   reported as a conflict. Accessibility rules, including status readable without color, cannot be
   set aside.
-- New products choose one clear color that fits what they are and give it one or two large, meaningful places. Restraint no
-  longer reads as no color.
+- New products choose one clear color that fits what they are and give it one or two large, meaningful
+  places. Restraint no longer reads as no color.
 - New utility products load one suitable type family with a system fallback. A system sans stays the
   default only where the product already uses it.
 - The homepage leads with who the work is for, offers one install command per agent, and links to a
