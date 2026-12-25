@@ -2,8 +2,9 @@
 
 **visual foundation profile:** utility
 
-use the existing product font, a system sans, or another conventional general-purpose family by
-default. grade Functionality 35, Design Quality 30, Craft 25, and Originality 10.
+use the existing product font, including a system sans when the product already uses one. for a new
+product, choose one conventional general-purpose family, actually load it, and keep a system
+fallback. grade Functionality 35, Design Quality 30, Craft 25, and Originality 10.
 
 ## best for
 

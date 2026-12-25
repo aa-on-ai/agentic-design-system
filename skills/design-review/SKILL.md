@@ -35,8 +35,9 @@ aside, and it never turns unverified behavior into a pass.
 - Use a real icon when a control has an icon equivalent. Preserve one coherent project family;
   otherwise use one appropriately licensed family (open source unless the project chose another),
   never a mix.
-- Utility work starts with the product font, a system sans, or another conventional general-purpose
-  family. Expressive typography requires an eligible surface or an explicit outcome.
+- Utility work starts with the product font, including a system sans the product already uses. A new
+  product gets one conventional general-purpose family that is actually loaded, with a system
+  fallback. Expressive typography requires an eligible surface or an explicit outcome.
 - Custom letter spacing and line height come from a declared type role, not decorative improvisation.
 - Avoid colons in interface copy when a normal phrase works. Literal time, links, code, protocols,
   structured data, and verbatim external data remain valid.
