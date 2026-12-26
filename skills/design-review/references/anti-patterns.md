@@ -9,8 +9,8 @@
 - Treating “inspired by this reference” as permission to copy incidental demo chrome instead of the reference’s actual quality cues.
 
 ## Typography Mistakes
-- Picking a font on autopilot. Inter, Roboto, Arial and system fonts are where agents land without deciding. An everyday tool should use a conventional, general-purpose family, chosen because it suits the content. Expressive work, such as a campaign page or a portfolio or game whose brief asks for character, should use a distinctive family that fits that character.
-- Same font on every project. Two everyday tools can share a family for good reasons. If two expressive products share one, check that both chose it.
+- Picking a font on autopilot. Inter, Roboto, Arial, Source Sans and system fonts are where agents land without deciding. An everyday tool should use a conventional, general-purpose family. Compare a few on the real content, then choose the one that reads clearly at small sizes, has the figures the page needs and suits this product's character. Expressive work, such as a campaign page or a portfolio or game whose brief asks for character, should use a distinctive family that fits that character.
+- Same font on every project. Two everyday tools can share a family for good reasons, but not because it was the first one you reached for. If two expressive products share one, check that both chose it.
 - Mushy scales with too many neighboring sizes.
 - Large type trying to rescue weak hierarchy.
 - Monospace used as a shortcut for "tech" personality.

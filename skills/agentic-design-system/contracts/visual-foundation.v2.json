@@ -37,8 +37,8 @@
       ],
       "defaultFonts": [
         "existing brand family",
-        "brief-approved expressive family",
-        "conventional fallback"
+        "for new work, a distinctive family that fits the brief and is actually loaded",
+        "conventional family only as the fallback while it loads"
       ],
       "weights": {
         "designQuality": 35,

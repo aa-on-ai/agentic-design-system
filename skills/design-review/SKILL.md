@@ -36,8 +36,9 @@ aside, and it never turns unverified behavior into a pass.
   otherwise use one appropriately licensed family (open source unless the project chose another),
   never a mix.
 - Utility work starts with the product font, including a system sans the product already uses. A new
-  product gets one conventional general-purpose family that is actually loaded, with a system
-  fallback. Expressive typography requires an eligible surface or an explicit outcome.
+  utility product gets one conventional general-purpose family that is actually loaded, with a system
+  fallback. Expressive work starts with the brand font. Without one, it gets a distinctive family that
+  fits the brief. Expressive typography requires an eligible surface or an explicit outcome.
 - Custom letter spacing and line height come from a declared type role, not decorative improvisation.
 - Avoid colons in interface copy when a normal phrase works. Literal time, links, code, protocols,
   structured data, and verbatim external data remain valid.

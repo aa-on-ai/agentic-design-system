@@ -13,7 +13,8 @@
 - Secondary text should step back without becoming weak or gray mush.
 
 ## Choosing And Pairing
-- Match the font to the job. An existing product or brand font comes first. Without one, an everyday tool gets a conventional, general-purpose family, and expressive work gets a distinctive one.
+- Match the font to the job. An existing product or brand font comes first. Without one, an everyday tool gets a conventional, general-purpose family that suits its content and character, and expressive work gets a distinctive one.
+- Load the font you choose, and check that its license covers this use. If the page must stand alone or work offline, embed it.
 - Start with one family and multiple weights before reaching for a second font.
 - Add a second typeface only when you need real contrast: editorial vs utilitarian, display vs body.
 - Inter is fine when a tool truly wants invisible utility. Choose it on purpose.
@@ -29,5 +30,5 @@
 ## Avoid
 - Inter/system font autopilot.
 - 14/15/16/18-style muddy scales.
-- Decorative display fonts in body copy.
+- Decorative display fonts in body copy. A distinctive family can set body text if it stays easy to read at that size.
 - Fake hierarchy created only with color changes.

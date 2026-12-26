@@ -2,8 +2,9 @@
 
 **visual foundation profile:** expressive
 
-expressive typography requires this eligible surface or another explicit outcome. grade Design
-Quality 35, Originality 30, Craft 20, and Functionality 15.
+use the existing brand font. for new work without one, choose a distinctive family that fits the brief
+and actually load it. expressive typography requires this eligible surface or another explicit outcome.
+grade Design Quality 35, Originality 30, Craft 20, and Functionality 15.
 
 ## best for
 
