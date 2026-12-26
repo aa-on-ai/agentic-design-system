@@ -22,6 +22,8 @@ All notable changes to Agentic Design System are recorded here.
   places. Restraint no longer reads as no color.
 - New utility products load one suitable type family with a system fallback. A system sans stays the
   default only where the product already uses it.
+- Font advice no longer contradicts itself. Everyday tools choose a conventional family; expressive work
+  chooses a distinctive one.
 - The homepage leads with who the work is for, offers one install command per agent, and links to a
   Claude Code-first quick start in `docs/INSTALL.md`.
 - Ember's introduction and `PHILOSOPHY.md` describe the current

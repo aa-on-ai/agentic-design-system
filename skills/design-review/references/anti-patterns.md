@@ -9,12 +9,12 @@
 - Treating “inspired by this reference” as permission to copy incidental demo chrome instead of the reference’s actual quality cues.
 
 ## Typography Mistakes
-- Inter, Roboto, Arial, or system font defaults as unexamined autopilot. agents reach for these every time. pick a distinctive font that matches the product's personality. there are thousands of fonts — using the default is a non-decision.
-- Same font on every project. if two different products use the same typeface, one of them chose wrong.
+- Picking a font on autopilot. Inter, Roboto, Arial and system fonts are where agents land without deciding. An everyday tool should use a conventional, general-purpose family, chosen because it suits the content. Expressive work, such as a campaign page or a portfolio or game whose brief asks for character, should use a distinctive family that fits that character.
+- Same font on every project. Two everyday tools can share a family for good reasons. If two expressive products share one, check that both chose it.
 - Mushy scales with too many neighboring sizes.
 - Large type trying to rescue weak hierarchy.
 - Monospace used as a shortcut for "tech" personality.
-- Too many font families fighting for attention (but two is usually right: one display + one body).
+- Too many font families fighting for attention. An everyday tool needs one. Expressive work can use two, one display and one body, when the contrast does something.
 
 ## Color Mistakes
 - Purple gradients, cyan glows, and generic AI-saas palettes.

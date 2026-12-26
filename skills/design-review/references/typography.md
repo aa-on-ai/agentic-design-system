@@ -12,10 +12,11 @@
 - Most product screens only need three practical levels: primary, secondary, tertiary.
 - Secondary text should step back without becoming weak or gray mush.
 
-## Pairing
+## Choosing And Pairing
+- Match the font to the job. An existing product or brand font comes first. Without one, an everyday tool gets a conventional, general-purpose family, and expressive work gets a distinctive one.
 - Start with one family and multiple weights before reaching for a second font.
 - Add a second typeface only when you need real contrast: editorial vs utilitarian, display vs body.
-- Avoid defaulting to Inter unless the product truly wants invisible utility.
+- Inter is fine when a tool truly wants invisible utility. Choose it on purpose.
 - Similar-but-different font pairings look accidental.
 
 ## Patterns Agents Miss
