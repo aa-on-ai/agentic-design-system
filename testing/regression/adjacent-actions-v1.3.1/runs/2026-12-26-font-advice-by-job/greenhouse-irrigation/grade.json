@@ -1,0 +1,62 @@
+{
+  "slug": "greenhouse-irrigation",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.4,
+    "originality": 8.5,
+    "craft": 8,
+    "functionality": 8.5
+  },
+  "weightedScore": 8.37,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "On the phone the moisture bars have no percentage scale and the water amounts have no label. The reading and target are written beside each bar, so nothing is lost, but the bars are harder to compare with a value than on desktop.",
+      "evidence": "rendered/default-390x844.png and rendered/error-390x844.png, every bay row compared with the headings in the desktop images."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The first start time sits about 9 px higher than the Bay 4 name beside it, while every later time lines up with its bay to within a pixel or two. It shows because this is the most important row.",
+      "evidence": "rendered/default-1280x800.png, 14:20 and Bay 4 compared with 14:34 and Bay 1. Same in rendered/error-1280x800.png."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The top of the phone error view is cramped. Check connection sits close under the site name and close above Next run, and the maintenance phone number drops to its own line away from Tom Okafor.",
+      "evidence": "rendered/error-390x844.png, first 120 px and the end of the dark header."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "Safe mode says the run starts in 28 min but shows no current time, only the 13:41 cut-off. Counting from 13:41 gives 39 minutes, so a careful reader has to work out which clock is meant.",
+      "evidence": "rendered/error-1280x800.png and rendered/error-390x844.png, line under 14:20."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "The target band is faint against its surroundings, about 1.3 to 1 in default and 1.2 to 1 against the track in error. Its height and the dark mark carry the reading more than its colour does.",
+      "evidence": "rendered/default-1280x800.png and rendered/error-1280x800.png, moisture column."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "Loading and empty are less resolved than the other states. Loading shows a closed lock while it is only checking, and the thick lime frame in empty looks heavier than the calm message inside it.",
+      "evidence": "rendered/loading-1280x800.png, status heading. rendered/empty-1280x800.png and rendered/empty-390x844.png, frame around the header."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "One idea holds the page together. The lime header drains into a pipe that waters each bay in turn, and the pipe goes dark in safe mode and hollow when nothing is planned. The start time is unmistakable, and Bay 4 is clearly the zone that needs help, with a hatched gap showing how far it is below target. The sums are right: 14, 9, 8, 7 and 4 minutes make 42, the five amounts make 4,604 litres, the start times follow on to 15:02, and every moisture mark sits at its stated value. Safe mode is the best state. It says what still runs, what is locked, who to call, what to ask for and who to try next. The findings are small alignment, spacing and labelling points, mostly on the phone.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "kitchen-pass",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.4,
+    "originality": 8,
+    "craft": 8,
+    "functionality": 8.3
+  },
+  "weightedScore": 8.18,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "In error the band says \"Was due 19:43\" while the clock reads 19:42, so the course looks late when it is still a minute away. The held rows use \"Was due at\" for times that really have passed, so the same words mean two things.",
+      "evidence": "rendered/error-1280x800.png and rendered/error-390x844.png, time column beside Table 4 compared with the clock and the held rows."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "Fish is marked Ready while its line says it has turbot for Table 1 up at 19:44, a minute after Table 4 is due to fire. Ready seems to mean able to take another course, but the screen does not say so.",
+      "evidence": "rendered/default-1280x800.png, Fish under Stations and the \"Fish is ready\" line in the amber band."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "The course history column is small grey text and ends about 38 px from the Stations column on desktop, so the two run close together. It repeats \"Course 3 of 7.\" style lines on every row, while the space below Stations stays empty.",
+      "evidence": "rendered/default-1280x800.png, the text at x 664 to 834 beside Stations at x 872."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The dashed part of the rail shows uneven longer dashes where one row meets the next, so it does not read as one continuous line.",
+      "evidence": "rendered/default-1280x800.png, rail between y 750 and 985."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The dark label \"Cooks Table 4 next\" looks the same as the dark seat labels used for allergy and cooking notes, which weakens the signal of the labels that matter most for safety.",
+      "evidence": "rendered/default-1280x800.png, Fish station compared with Seat 2 and Seat 3."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "On the phone loading view the heading leaves the single word \"feed\" on a second line, with the icon centred between the two lines. The course bars also lose their dish names on the phone.",
+      "evidence": "rendered/loading-390x844.png, \"Connecting to the order feed\". rendered/default-390x844.png, Course 4 of 7."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "The next table owns the screen. The amber band, the large table number and the fire time can be read from a distance, and the time rail runs from that band into the rest of the order before turning dashed for held tables. The detail is convincing and it adds up: seven tables come to 19 guests in service and in the empty state, every countdown matches the 19:42 clock, each dish sits at its right place in the seven courses, and the hold lengths match the hold start times. Error replaces the amber with white and a red bar, marks every reading as of 19:41 and tells the expediter to fire by voice. The weaker points are a due time worded as past, tight and small secondary text, and a few rough details in the rail and loading view.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

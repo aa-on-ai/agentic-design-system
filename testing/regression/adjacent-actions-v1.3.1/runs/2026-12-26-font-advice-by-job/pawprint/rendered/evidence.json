@@ -1,0 +1,1560 @@
+{
+  "evidenceFormat": 2,
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-12-26-font-advice-by-job/pawprint/artifact/index.html",
+  "stateSource": "state-hash",
+  "capturedStates": [
+    "default",
+    "loading",
+    "empty",
+    "error"
+  ],
+  "breakpoints": [
+    "390x844",
+    "1280x800"
+  ],
+  "axeAvailable": true,
+  "snapshots": [
+    {
+      "state": "default",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 1853,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Live at 11:42am New walk Next action Moose has no walker at 12:15pm Kit Holloway went home sick at 11:20am. Moose is a Bernese mountain dog. 104 lb and strong on the leash. Double clip. Who can take it Femi Adeyemi 6 min away, walked Moose 9 times Fre",
+      "renderSignature": "ce4742c5",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Live at 11:42am"
+          },
+          {
+            "selector": "h1#top",
+            "text": "Moose has no walker at 12:15pm"
+          },
+          {
+            "selector": "p.lede",
+            "text": "Kit Holloway went home sick at 11:20am. Moose is a Bernese mountain dog. 104 lb and strong on the leash. Double clip."
+          },
+          {
+            "selector": "span",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 1:45pm"
+          },
+          {
+            "selector": "b",
+            "text": "12:09pm"
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano picked up 18 minutes late. Back 12:18pm, insulin at 12:30pm."
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano needs it for 2:30pm. Ruth Whitcombe hasn’t replied since 10:55am."
+          },
+          {
+            "selector": "summary",
+            "text": "11 done by 11:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:00am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:00am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:45am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:45am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:30am"
+          },
+          {
+            "selector": "h3",
+            "text": "Out now, 11:42am"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:15pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:33am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:18pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:15pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 1:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 1:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "1:15pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 2:00pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "1:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 2:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "2:00pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 3:00pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "2:30pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 3:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "3:15pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 4:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:18pm"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:15pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Off sick since 11:20am"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:30pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 1:45pm"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "default",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 2358,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Live at 11:42am New walk Next action Moose has no walker at 12:15pm Kit Holloway went home sick at 11:20am. Moose is a Bernese mountain dog. 104 lb and strong on the leash. Double clip. Who can take it Femi Adeyemi 6 min away, walked Moose 9 times Fre",
+      "renderSignature": "ca4dd302",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Live at 11:42am"
+          },
+          {
+            "selector": "h1#top",
+            "text": "Moose has no walker at 12:15pm"
+          },
+          {
+            "selector": "p.lede",
+            "text": "Kit Holloway went home sick at 11:20am. Moose is a Bernese mountain dog. 104 lb and strong on the leash. Double clip."
+          },
+          {
+            "selector": "span",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 1:45pm"
+          },
+          {
+            "selector": "b",
+            "text": "12:09pm"
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano picked up 18 minutes late. Back 12:18pm, insulin at 12:30pm."
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano needs it for 2:30pm. Ruth Whitcombe hasn’t replied since 10:55am."
+          },
+          {
+            "selector": "b.nowtag",
+            "text": "11:42am"
+          },
+          {
+            "selector": "span.vh",
+            "text": "11:42am"
+          },
+          {
+            "selector": "span",
+            "text": "12:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:15pm to 1:15pm, no walker, active risk"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:18pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:15am to 9:00am, Bea Castellano"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:30am to 10:15am, Bea Castellano"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:33am to 12:18pm, Bea Castellano, active risk"
+          },
+          {
+            "selector": "span",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:45pm to 1:30pm, Bea Castellano"
+          },
+          {
+            "selector": "span",
+            "text": "2:30pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 2:30pm to 3:30pm, Bea Castellano, active risk"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:30am to 9:30am, Dov Abramson"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:00am to 10:45am, Dov Abramson"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:30am to 12:15pm, Dov Abramson"
+          },
+          {
+            "selector": "span",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:45pm to 1:30pm, Dov Abramson"
+          },
+          {
+            "selector": "p",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:15am to 10:15am, Femi Adeyemi"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:45am to 11:30am, Femi Adeyemi"
+          },
+          {
+            "selector": "span",
+            "text": "2:00pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 2:00pm to 3:00pm, Femi Adeyemi"
+          },
+          {
+            "selector": "p",
+            "text": "Off sick since 11:20am"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:30am to 9:30am, Kit Holloway"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:15am to 11:00am, Kit Holloway"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:30pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:30am to 11:15am, Marguerite Tran"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:30am to 12:30pm, Marguerite Tran"
+          },
+          {
+            "selector": "span",
+            "text": "1:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 1:15pm to 2:00pm, Marguerite Tran"
+          },
+          {
+            "selector": "span",
+            "text": "3:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 3:15pm to 4:00pm, Marguerite Tran"
+          },
+          {
+            "selector": "p",
+            "text": "Free until 1:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:00am to 10:00am, Sunil Rao"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:30am to 11:15am, Sunil Rao"
+          },
+          {
+            "selector": "span",
+            "text": "1:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 1:45pm to 2:30pm, Sunil Rao"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 173,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Connecting New walk opens when today’s walks load New walk Loading Getting today’s walks Bookings, shifts and walker check-ins are on their way.",
+      "renderSignature": "652a1426",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 173,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Connecting New walk opens when today’s walks load New walk Loading Getting today’s walks Bookings, shifts and walker check-ins are on their way.",
+      "renderSignature": "652a1426",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 635,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Live at 7:10am New walk Next action No walks booked today Last Tuesday’s 22 regular walks are ready to copy over with the same walkers and times. To start from scratch, use New walk. Copy last Tuesday’s walks No active risks All 6 walkers are on shift",
+      "renderSignature": "da9de111",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Live at 7:10am"
+          },
+          {
+            "selector": "p.calm",
+            "text": "All 6 walkers are on shift today. Bea Castellano, Dov Abramson and Kit Holloway start first, at 8:00am."
+          },
+          {
+            "selector": "span",
+            "text": "8:00am to 4:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "8:00am to 2:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "9:00am to 5:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "8:00am to 4:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "10:00am to 5:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "8:30am to 3:00pm"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 865,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Live at 7:10am New walk Next action No walks booked today Last Tuesday’s 22 regular walks are ready to copy over with the same walkers and times. To start from scratch, use New walk. Copy last Tuesday’s walks No active risks All 6 walkers are on shift",
+      "renderSignature": "8a91c287",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Live at 7:10am"
+          },
+          {
+            "selector": "p.calm",
+            "text": "All 6 walkers are on shift today. Bea Castellano, Dov Abramson and Kit Holloway start first, at 8:00am."
+          },
+          {
+            "selector": "span.shift",
+            "text": "8:00am to 4:00pm"
+          },
+          {
+            "selector": "span.shift",
+            "text": "8:00am to 2:00pm"
+          },
+          {
+            "selector": "span.shift",
+            "text": "9:00am to 5:00pm"
+          },
+          {
+            "selector": "span.shift",
+            "text": "8:00am to 4:00pm"
+          },
+          {
+            "selector": "span.shift",
+            "text": "10:00am to 5:00pm"
+          },
+          {
+            "selector": "span.shift",
+            "text": "8:30am to 3:00pm"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": true,
+      "renderedTextLength": 1862,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Not syncing since 11:42am New walk is off while the schedule is read-only New walk Schedule is read-only The schedule isn’t connecting You’re looking at the copy saved at 11:42am. Bookings and assignments are off until it reconnects. Walkers keep toda",
+      "renderSignature": "0fa33ad2",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Not syncing since 11:42am"
+          },
+          {
+            "selector": "p.lede",
+            "text": "You’re looking at the copy saved at 11:42am. Bookings and assignments are off until it reconnects. Walkers keep today’s "
+          },
+          {
+            "selector": "p.hint",
+            "text": "Last tried 11:48am"
+          },
+          {
+            "selector": "h2#rh",
+            "text": "3 active risks as of 11:42am"
+          },
+          {
+            "selector": "h3",
+            "text": "Moose has no walker at 12:15pm"
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano picked up 18 minutes late. Back 12:18pm, insulin at 12:30pm."
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano needs it for 2:30pm. Ruth Whitcombe hasn’t replied since 10:55am."
+          },
+          {
+            "selector": "h2#sh",
+            "text": "Today’s walks, saved 11:42am"
+          },
+          {
+            "selector": "summary",
+            "text": "11 done by 11:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "8:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 9:30am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:00am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "9:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:00am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 10:45am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:15am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:00am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:15am"
+          },
+          {
+            "selector": "span.t",
+            "text": "10:45am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 11:30am"
+          },
+          {
+            "selector": "h3",
+            "text": "Out at 11:42am"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:15pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:30am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "11:33am"
+          },
+          {
+            "selector": "span.s",
+            "text": "Back 12:18pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:15pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 1:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 1:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "1:15pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 2:00pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "1:45pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 2:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "2:00pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 3:00pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "2:30pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 3:30pm"
+          },
+          {
+            "selector": "span.t",
+            "text": "3:15pm"
+          },
+          {
+            "selector": "span.s",
+            "text": "Until 4:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:18pm"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:15pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span",
+            "text": "Off sick since 11:20am"
+          },
+          {
+            "selector": "span",
+            "text": "Out until 12:30pm"
+          },
+          {
+            "selector": "span",
+            "text": "Free until 1:45pm"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "\"Nunito Sans\", system-ui, sans-serif",
+        "color": "rgb(32, 38, 26)",
+        "backgroundColor": "rgb(243, 243, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": true,
+      "renderedTextLength": 2339,
+      "renderedTextSample": "Pawprint Tuesday, January 12 Not syncing since 11:42am New walk is off while the schedule is read-only New walk Schedule is read-only The schedule isn’t connecting You’re looking at the copy saved at 11:42am. Bookings and assignments are off until it reconnects. Walkers keep toda",
+      "renderSignature": "34c808a6",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [
+          {
+            "selector": "span#sync",
+            "text": "Not syncing since 11:42am"
+          },
+          {
+            "selector": "p.lede",
+            "text": "You’re looking at the copy saved at 11:42am. Bookings and assignments are off until it reconnects. Walkers keep today’s "
+          },
+          {
+            "selector": "p.hint",
+            "text": "Last tried 11:48am"
+          },
+          {
+            "selector": "h2#rh",
+            "text": "3 active risks as of 11:42am"
+          },
+          {
+            "selector": "h3",
+            "text": "Moose has no walker at 12:15pm"
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano picked up 18 minutes late. Back 12:18pm, insulin at 12:30pm."
+          },
+          {
+            "selector": "p",
+            "text": "Bea Castellano needs it for 2:30pm. Ruth Whitcombe hasn’t replied since 10:55am."
+          },
+          {
+            "selector": "h2#sh",
+            "text": "Today’s walks, saved 11:42am"
+          },
+          {
+            "selector": "b.nowtag",
+            "text": "11:42am"
+          },
+          {
+            "selector": "span.vh",
+            "text": "11:42am"
+          },
+          {
+            "selector": "span",
+            "text": "12:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:15pm to 1:15pm, no walker, active risk"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:18pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:15am to 9:00am, Bea Castellano"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:30am to 10:15am, Bea Castellano"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:33am to 12:18pm, Bea Castellano, active risk"
+          },
+          {
+            "selector": "span",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:45pm to 1:30pm, Bea Castellano"
+          },
+          {
+            "selector": "span",
+            "text": "2:30pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 2:30pm to 3:30pm, Bea Castellano, active risk"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:30am to 9:30am, Dov Abramson"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:00am to 10:45am, Dov Abramson"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:30am to 12:15pm, Dov Abramson"
+          },
+          {
+            "selector": "span",
+            "text": "12:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 12:45pm to 1:30pm, Dov Abramson"
+          },
+          {
+            "selector": "p",
+            "text": "Free until 2:00pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:15am to 10:15am, Femi Adeyemi"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:45am to 11:30am, Femi Adeyemi"
+          },
+          {
+            "selector": "span",
+            "text": "2:00pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 2:00pm to 3:00pm, Femi Adeyemi"
+          },
+          {
+            "selector": "p",
+            "text": "Off sick since 11:20am"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 8:30am to 9:30am, Kit Holloway"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:15am to 11:00am, Kit Holloway"
+          },
+          {
+            "selector": "p",
+            "text": "Out until 12:30pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:30am to 11:15am, Marguerite Tran"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 11:30am to 12:30pm, Marguerite Tran"
+          },
+          {
+            "selector": "span",
+            "text": "1:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 1:15pm to 2:00pm, Marguerite Tran"
+          },
+          {
+            "selector": "span",
+            "text": "3:15pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 3:15pm to 4:00pm, Marguerite Tran"
+          },
+          {
+            "selector": "p",
+            "text": "Free until 1:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 9:00am to 10:00am, Sunil Rao"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 10:30am to 11:15am, Sunil Rao"
+          },
+          {
+            "selector": "span",
+            "text": "1:45pm"
+          },
+          {
+            "selector": "span.vh",
+            "text": ", 1:45pm to 2:30pm, Sunil Rao"
+          }
+        ],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    }
+  ],
+  "gates": {
+    "axeAvailable": true,
+    "seriousAxeViolations": 0,
+    "horizontalOverflowAt": [],
+    "landmarkFailures": [],
+    "liveRegionFailures": [],
+    "stateRendered": {
+      "default": true,
+      "loading": true,
+      "empty": true,
+      "error": true
+    },
+    "renderedFonts": [
+      "\"Nunito Sans\", system-ui, sans-serif"
+    ],
+    "touchTargetsUnder48": [],
+    "touchTargetsUnder44": [],
+    "clsAvailable": true,
+    "clsThreshold": 0.1,
+    "maxCumulativeLayoutShift": 0,
+    "cumulativeLayoutShiftAt": [
+      {
+        "state": "default",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "default",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      }
+    ],
+    "clsUnavailableAt": [],
+    "clsFailures": [],
+    "modalInteractions": {
+      "receiptPath": "modal-interaction-receipt.json",
+      "required": false,
+      "passed": true,
+      "requiredDialogs": [],
+      "failures": []
+    }
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "evidenceFormat": 2,
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-12-26-font-advice-by-job/kitchen-pass/artifact/index.html",
+  "stateSource": "state-hash",
+  "capturedStates": [
+    "default",
+    "loading",
+    "empty",
+    "error"
+  ],
+  "breakpoints": [
+    "390x844",
+    "1280x800"
+  ],
+  "axeAvailable": true,
+  "snapshots": [
+    {
+      "state": "default",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 1424,
+      "renderedTextSample": "Saltmarsh service pass 19 guests at 7 tables, 2 on hold Order feed live Kitchen clock 19:42 Fire at 19:43 in 1 min Table 4 2 guests Turbot, mussel butter, sea beet Seat 2 No shellfish. Chive butter, not mussel. Course 4 of 7 Clear to fire Fish is ready and nothing is holding Tabl",
+      "renderSignature": "0c8f7c68",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 10,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "default",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 1465,
+      "renderedTextSample": "Saltmarsh service pass 19 guests at 7 tables, 2 on hold Order feed live Kitchen clock 19:42 Fire at 19:43 in 1 min Table 4 2 guests Turbot, mussel butter, sea beet Seat 2 No shellfish. Chive butter, not mussel. Course 4 of 7 Oyster Eel Scallop Turbot Duck Curd Tart Clear to fire ",
+      "renderSignature": "e1f3b52c",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 9,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 358,
+      "renderedTextSample": "Saltmarsh service pass Getting tonight’s tables Order feed connecting Kitchen clock 19:42 Fire at Loading the next course Connecting to the order feed Firing turns on when the order arrives. You can still call a station. Fire next course Call station Firing order Stations Larder ",
+      "renderSignature": "9c2d15a1",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 7,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 358,
+      "renderedTextSample": "Saltmarsh service pass Getting tonight’s tables Order feed connecting Kitchen clock 19:42 Fire at Loading the next course Connecting to the order feed Firing turns on when the order arrives. You can still call a station. Fire next course Call station Firing order Stations Larder ",
+      "renderSignature": "9c2d15a1",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 6,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 987,
+      "renderedTextSample": "Saltmarsh service pass 19 guests booked at 7 tables Order feed live Kitchen clock 17:48 Arrives 18:00 in 12 min No tables seated yet Table 6 arrives first, 4 guests Its first course appears here when the dining room sends the ticket. Oyster, cucumber, horseradish opens the menu. ",
+      "renderSignature": "eacc7b63",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 9,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 987,
+      "renderedTextSample": "Saltmarsh service pass 19 guests booked at 7 tables Order feed live Kitchen clock 17:48 Arrives 18:00 in 12 min No tables seated yet Table 6 arrives first, 4 guests Its first course appears here when the dining room sends the ticket. Oyster, cucumber, horseradish opens the menu. ",
+      "renderSignature": "eacc7b63",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 8,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": true,
+      "renderedTextLength": 1614,
+      "renderedTextSample": "Saltmarsh service pass 19 guests at 7 tables, 2 on hold Kitchen clock 19:42 Order feed offline since 19:41 Nothing you press here can fire a course. Station calls still work, on the kitchen intercom. Reconnect feed Was due 19:43 Table 4 2 guests Turbot, mussel butter, sea beet Se",
+      "renderSignature": "7c4a59c6",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 10,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Overpass, system-ui, sans-serif",
+        "color": "rgb(22, 33, 29)",
+        "backgroundColor": "rgb(227, 232, 229)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": true,
+      "renderedTextLength": 1674,
+      "renderedTextSample": "Saltmarsh service pass 19 guests at 7 tables, 2 on hold Order feed offline Kitchen clock 19:42 Order feed offline since 19:41 Nothing you press here can fire a course. Station calls still work, on the kitchen intercom. Reconnect feed Was due 19:43 Table 4 2 guests Turbot, mussel ",
+      "renderSignature": "2303fa41",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 9,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "verified",
+          "declaredCount": 1,
+          "declaredIds": [
+            "caller"
+          ],
+          "visibleCount": 0,
+          "openedByGenericTrigger": true,
+          "surfaces": [
+            {
+              "key": "caller",
+              "id": "caller",
+              "role": null,
+              "visible": true,
+              "initialFocusInside": true,
+              "focusableCount": 5,
+              "backgroundFocusable": [],
+              "triggerSelector": "#call",
+              "status": "verified",
+              "checks": {
+                "initialFocus": "passed",
+                "tabContainment": "passed",
+                "escapeDismissal": "passed",
+                "focusReturn": "passed",
+                "backgroundInert": "passed"
+              },
+              "forwardContained": true,
+              "backwardContained": true,
+              "dismissedByEscape": true,
+              "focusReturned": true,
+              "openedByDeterministicTrigger": true
+            }
+          ]
+        },
+        "ungatedHoverMotion": []
+      }
+    }
+  ],
+  "gates": {
+    "axeAvailable": true,
+    "seriousAxeViolations": 0,
+    "horizontalOverflowAt": [],
+    "landmarkFailures": [],
+    "liveRegionFailures": [],
+    "stateRendered": {
+      "default": true,
+      "loading": true,
+      "empty": true,
+      "error": true
+    },
+    "renderedFonts": [
+      "Overpass, system-ui, sans-serif"
+    ],
+    "touchTargetsUnder48": [],
+    "touchTargetsUnder44": [],
+    "clsAvailable": true,
+    "clsThreshold": 0.1,
+    "maxCumulativeLayoutShift": 0,
+    "cumulativeLayoutShiftAt": [
+      {
+        "state": "default",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "default",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      }
+    ],
+    "clsUnavailableAt": [],
+    "clsFailures": [],
+    "modalInteractions": {
+      "receiptPath": "modal-interaction-receipt.json",
+      "required": true,
+      "passed": true,
+      "requiredDialogs": [
+        "caller"
+      ],
+      "failures": []
+    }
+  }
+}

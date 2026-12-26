@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "kind": "ads.modal-interaction-receipt",
+  "sourceEvidence": "evidence.json",
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-12-26-font-advice-by-job/kitchen-pass/artifact/index.html",
+  "required": true,
+  "requiredDialogs": [
+    "caller"
+  ],
+  "breakpoints": [
+    "390x844",
+    "1280x800"
+  ],
+  "checks": [
+    {
+      "state": "default",
+      "breakpoint": "390x844",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "default",
+      "breakpoint": "1280x800",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "loading",
+      "breakpoint": "390x844",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "loading",
+      "breakpoint": "1280x800",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "empty",
+      "breakpoint": "390x844",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "empty",
+      "breakpoint": "1280x800",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "error",
+      "breakpoint": "390x844",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    },
+    {
+      "state": "error",
+      "breakpoint": "1280x800",
+      "dialogId": "caller",
+      "dialogKey": "caller",
+      "status": "verified",
+      "reason": null,
+      "checks": {
+        "initialFocus": "passed",
+        "tabContainment": "passed",
+        "escapeDismissal": "passed",
+        "focusReturn": "passed",
+        "backgroundInert": "passed"
+      },
+      "openedByDeterministicTrigger": true
+    }
+  ],
+  "failures": [],
+  "passed": true
+}

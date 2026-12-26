@@ -1,0 +1,62 @@
+{
+  "slug": "radio-rundown",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.5,
+    "originality": 8.4,
+    "craft": 8.2,
+    "functionality": 8.2
+  },
+  "weightedScore": 8.36,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "The main timing risk, 1:10 late to Town Hall, is not stated in the first phone screen in default or error, or in the first desktop screen in error. The red band shows only an unlabeled yellow gap, while the summary line gives the reassuring 12:58:40 finish. The open card offers a fix before the problem has been named.",
+      "evidence": "default-390x844.png, late row at about 1,140 pixels down; error-390x844.png, at about 1,275; error-1280x800.png, at about 868."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "On the phone the main action in the locked state sits on the bottom edge of the first screen. Call host runs from about 801 to 849 pixels in an 844 pixel tall view.",
+      "evidence": "error-390x844.png, Noticeboard card."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The yellow late gap on the show timeline shrinks to about 2 pixels on the phone and sits against the white Town Hall marker, so it is very easy to miss.",
+      "evidence": "default-390x844.png and error-390x844.png, timeline in the red band."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The timeline uses dark, white, pink, outlined and yellow blocks with no segment names or key. Only Now and Town Hall 12:40 are labeled, so the reader has to match the blocks to the list by order and length.",
+      "evidence": "default-1280x800.png and default-390x844.png, timeline in the red band."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The locked panel on the phone spreads to 4 pixels from the screen edge while everything else keeps a 16 pixel margin or runs full width. It looks slightly out of place.",
+      "evidence": "error-390x844.png, The order is held by playout panel."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "Dashed outlines mean two things in the empty state: the space waiting for a rundown and the disabled Move segment button inside it.",
+      "evidence": "empty-1280x800.png and empty-390x844.png, Nothing in the rundown yet panel."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "This is strong, specific work with minor findings only. The red on-air band, the large countdown and the proportional show timeline make the live situation clear at a glance, and the list below reads like a real running order. The arithmetic holds: every start time follows from the one before it, the show ends at 12:58:40 with 1:20 in hand, and the 1:10 overrun matches the late row. Both suggested fixes work, since moving Noticeboard gives 0:50 in hand and running it in 0:50 opens Town Hall on time. The locked state is the best part. The show stays on air, a dark band explains who holds the order and until when, Move segment steps back and Call host becomes the main action. Loading and empty are distinct and honest. The score is held back by how late the 1:10 risk is named, an unlabeled timeline and small phone details.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f3ea">
+<title>Pawprint dispatch, Tuesday, January 12</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' rx='56' fill='%23e0e15a'/%3E%3Cg transform='translate(32 32) scale(.75)' fill='%2320261a'%3E%3Cpath d='M236,108a24,24,0,1,1-24-24A24,24,0,0,1,236,108ZM68,108a24,24,0,1,0-24,24A24,24,0,0,0,68,108ZM92,84A24,24,0,1,0,68,60,24,24,0,0,0,92,84Zm72,0a24,24,0,1,0-24-24A24,24,0,0,0,164,84Zm48,100a44,44,0,0,1-61.1,40.55,60.15,60.15,0,0,0-45.8,0A44,44,0,0,1,67,145.34,31.33,31.33,0,0,0,81.91,126.6a48,48,0,0,1,92.18,0A31.34,31.34,0,0,0,189,145.34,44,44,0,0,1,212,184Zm-24,0a20,20,0,0,0-10.49-17.6l-.1-.06a55.22,55.22,0,0,1-26.37-33,24,24,0,0,0-46.08,0,55.21,55.21,0,0,1-26.37,33.05l-.1.06A20,20,0,0,0,88,204a19.77,19.77,0,0,0,7.8-1.58l.13,0a84,84,0,0,1,64.14,0l.13,0A19.77,19.77,0,0,0,168,204,20,20,0,0,0,188,184Z'/%3E%3C/g%3E%3C/svg%3E">
+<!--
+  Type: Nunito Sans, variable 400 to 800, Latin subset. Copyright 2016 The Nunito Sans Project Authors
+  (https://github.com/Fonthausen/NunitoSans), SIL Open Font License 1.1 (https://openfontlicense.org).
+  Icons: Phosphor Icons, bold. Copyright (c) 2023 Phosphor Icons, MIT License
+  (https://github.com/phosphor-icons/core/blob/main/LICENSE).
+  All people, dogs, addresses and phone numbers are made up.
+-->
+<style>
+/* Tokens. Type roles: small 14/20, body 16/24, section 20/28, headline 32/38 (28/34 on phones). */
+:root{
+  --page:#f3f3ea;--raise:#fffffa;--ink:#20261a;--soft:#555c48;--line:#d6d7c6;--edge:#8a917a;
+  --ball:#e0e15a;--ball-lit:#f4f5c6;--ball-edge:#8f931f;--done:#e4e5d8;
+  --risk:#9c3216;--risk-pale:#fbe9e1;
+  --r:8px;--r-panel:16px;--side:184px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--page);color:var(--ink);font:400 1rem/1.5 "Nunito Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;min-height:100vh;min-height:100svh}
+ul,ol{list-style:none;padding:0}
+button,select,input{font:inherit;color:inherit}
+h1{font-size:2rem;line-height:1.1875;font-weight:800;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.4;font-weight:800}
+h3{font-size:1rem;line-height:1.5;font-weight:700}
+h1:focus{outline:none}
+p{text-wrap:pretty}
+.i{width:1.25em;height:1.25em;fill:currentColor;flex:none;display:block}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 2px var(--raise)}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}
+
+/* Controls */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 16px;border:1px solid var(--edge);border-radius:var(--r);background:var(--raise);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none;cursor:pointer;transition:background-color .12s}
+.btn:active{background:var(--done)}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:var(--raise);padding-inline:20px}
+.btn.solid:active{background:#3b4431}
+.btn:disabled{background:transparent;border-color:var(--line);color:#656b59;cursor:not-allowed}
+@media (hover:hover) and (pointer:fine){
+  .btn:not(:disabled):hover{background:var(--page)}
+  .btn.solid:hover{background:#3b4431}
+  .bar:hover,.row:hover{border-color:var(--ink)}
+}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+
+/* Header */
+.top{display:flex;align-items:center;gap:24px;min-height:80px}
+.brand{display:flex;align-items:center;gap:8px;font-size:1.25rem;font-weight:800;line-height:1.4}
+.brand .i{width:28px;height:28px}
+.day{display:flex;flex-wrap:wrap;column-gap:12px;font-weight:700}
+.day span{color:var(--soft);font-weight:400}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:16px}
+#nw-why{color:var(--soft);font-size:.875rem;line-height:1.43}
+
+/* Notice */
+#note p{display:flex;gap:8px;align-items:center;font-weight:700}
+#note:not(:empty){display:flex;align-items:center;gap:16px;margin-bottom:16px}
+
+/* Lead */
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:start}
+.panel{background:var(--ball);border-radius:var(--r-panel);padding:24px 28px 28px}
+.panel.quiet{background:var(--done)}
+.panel.alert{background:var(--raise);border:2px solid var(--risk);padding:22px 26px 26px}
+.tag{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:4px}
+.alert .tag{color:var(--risk)}
+.lede{max-width:66ch;margin-top:8px}
+.lead.offline{grid-template-columns:minmax(0,1fr);gap:8px}
+.panel.alert{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:center}
+.alert .acts{margin:0!important;flex-direction:row-reverse}
+.offline .risks ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
+.alert .hint{margin:0 8px 0 0}
+.panel>.acts{margin-top:20px}
+.hint{color:var(--soft);margin-left:8px}
+.picks{border:0;padding:0;margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.picks legend{font-weight:700;padding:0 0 8px}
+.pick{position:relative;display:grid;padding:11px 15px;border:1px solid var(--ball-edge);border-radius:var(--r);background:var(--ball-lit);font-size:.875rem;line-height:1.43;cursor:pointer}
+.pick input{appearance:none;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);margin:0;border-radius:var(--r);cursor:pointer}
+.pick-n{display:flex;justify-content:space-between;gap:8px;font-size:1rem;line-height:1.5;font-weight:700}
+.pick:has(:checked){background:var(--raise);border-color:var(--ink);outline:1px solid var(--ink)}
+.decide{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:center;margin-top:16px}
+.risks{padding-top:24px}
+.risks ul{margin-top:12px;display:grid;gap:24px}
+.risk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px}
+.risk-i{color:var(--risk);font-size:1.2rem}
+.risk p,.calm{color:var(--soft)}
+.risk .acts{margin-top:8px}
+.calm{margin-top:4px;max-width:48ch}
+
+/* Schedule */
+.sched,.roster{margin-top:40px}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:16px}
+.sh .key{margin-left:auto;color:var(--soft);font-size:.875rem;line-height:1.43}
+.board{margin-top:12px}
+.axis,.cover,.lane{display:grid;grid-template-columns:var(--side) minmax(0,1fr)}
+.track{position:relative}
+.axis{height:32px;padding-top:6px;font-size:.875rem;line-height:1.43;color:var(--soft)}
+.axis .track span,.cover li{position:absolute;padding-left:6px;white-space:nowrap}
+.nowtag{position:absolute;z-index:1;transform:translateX(-50%);top:-2px;padding:2px 5px;border-radius:4px;background:var(--ink);color:var(--raise);white-space:nowrap}
+.cover{height:32px;padding-top:6px;font-size:.875rem;line-height:1.43}
+.cover .who{font-size:inherit;line-height:inherit}
+.cover li{font-weight:700}
+.cover .cur{padding:0;transform:translateX(-50%)}
+.zero{color:var(--risk)}
+.lanes{position:relative;padding-top:4px}
+.lane{position:relative;min-height:56px}
+.lane .who h3{line-height:1.375;padding-top:6px}
+.lane .who p{font-size:.875rem;line-height:1.43;color:var(--soft)}
+.lane .track{height:56px}
+.lane .track::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/calc(100%/9 + .02px) 100%}
+.need .who h3,.need .who p{color:var(--risk)}
+.band{position:absolute;inset-block:2px;background:var(--raise)}
+.shift{position:absolute;z-index:2;top:18px;margin-left:4px;padding:0 8px;background:var(--raise);font-size:.875rem;line-height:1.43;color:var(--soft)}
+.nowline{position:absolute;inset:0 0 0 var(--side);pointer-events:none;z-index:1}
+.nowline i{position:absolute;inset-block:-4px 0;width:2px;margin-left:-1px;background:var(--ink)}
+.lane .track li,.ghost{position:absolute;top:4px;height:48px;z-index:2;padding-inline:1px}
+.bar{display:block;width:100%;height:48px;padding:3px 7px;border:1px solid transparent;border-radius:var(--r);text-align:left;font-size:.875rem;line-height:1.43;white-space:nowrap;cursor:pointer}
+.bar b,.bar>span:not(.vh){display:flex;align-items:center;gap:4px}
+.bar b{font-weight:700}
+.ghost{font-size:.875rem;line-height:1.43;padding:3px 8px;border:2px dashed var(--ball-edge);border-radius:var(--r);background:var(--ball-lit);white-space:nowrap}
+.ghost b{display:block}
+.done.bar,.done.row{background:var(--done);color:var(--soft)}
+.next{background:var(--raise);border-color:var(--edge)}
+.out{background:var(--ball);border-color:var(--ball-edge)}
+.open{background:var(--risk-pale);border-color:var(--risk)}
+.risky b .i{color:var(--risk)}
+[data-mode=offline] .out{background:var(--raise);border-color:var(--ink)}
+[aria-expanded=true]{outline:2px solid var(--ink);outline-offset:-1px}
+.detail{padding:16px 0 20px}
+.lane .detail{grid-column:2;position:relative;z-index:3;background:var(--page)}
+.detail dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px}
+.detail dt{font-weight:700}
+.detail dd{margin:0;font-size:.875rem;line-height:1.43}
+.detail .acts{margin-top:12px}
+
+/* Agenda */
+.gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:24px 0 8px}
+.gh p{color:var(--soft);font-size:.875rem;line-height:1.43}
+.grp ul,.done ul{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:68px minmax(0,1fr) auto;column-gap:8px;align-items:center;width:100%;min-height:64px;padding:9px 11px;border:1px solid transparent;border-radius:var(--r);text-align:left;cursor:pointer}
+.row.open{border-color:var(--risk)}
+.row .d{display:flex;align-items:center;gap:4px;font-weight:700}
+.row .p{grid-column:2/-1;font-size:.875rem;line-height:1.43}
+.row .t{font-weight:700;white-space:nowrap}
+.row .s{display:flex;align-items:center;gap:8px;font-size:.875rem;line-height:24px}
+[aria-expanded=true] .s .i,.done[open]>summary .i{transform:rotate(180deg)}
+summary{display:flex;align-items:center;gap:8px;min-height:48px;font-weight:700;cursor:pointer;list-style:none;border-radius:var(--r)}
+summary::-webkit-details-marker{display:none}
+.roster ul{margin-top:8px}
+.roster ul:not(.strip) li{display:flex;justify-content:space-between;gap:16px;padding:6px 0}
+.roster span{color:var(--soft);text-align:right}
+.sub{margin-top:12px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:8px 4px;margin-bottom:16px}
+.strip li{font-size:.875rem;line-height:1.43;color:var(--soft)}
+.strip b{display:block;color:var(--ink);font-size:1rem;line-height:1.5}
+
+/* Loading */
+.sk{display:block;height:48px;border-radius:var(--r);background:var(--done);animation:pulse 1.4s ease-in-out infinite alternate}
+.quiet .sk{background:var(--page)}.sk-row .sk{flex:1;height:88px}
+.sk-b{width:200px;margin-top:20px}
+.sk-row{display:flex;gap:8px;margin-top:20px}
+.sk-h{height:24px;width:180px}.sk-t{height:20px;width:88%;margin-top:20px}.sk-s{height:16px;width:62%;margin-top:8px}
+.sk-lanes{margin-top:80px;display:grid;gap:8px}
+.sk-lanes>div{display:grid;grid-template-columns:var(--side) minmax(0,1fr);align-items:center}
+.sk-lanes span{display:flex;gap:24px}
+.sk-lanes span .sk{width:14%}.sk-n{height:20px;width:120px}
+@keyframes pulse{to{opacity:.55}}
+
+/* New walk */
+dialog{margin:auto;width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:var(--r-panel);padding:28px;background:var(--raise);color:var(--ink);box-shadow:0 16px 48px rgb(32 38 26/.28)}
+dialog::backdrop{background:rgb(32 38 26/.5)}
+#fields{display:grid;gap:20px;margin-top:20px}
+.f label,.f legend{display:block;font-weight:700;padding:0;margin-bottom:4px}
+.f p{color:var(--soft);font-size:.875rem;line-height:1.43;margin-top:4px}
+.sel{position:relative;display:block}
+.sel .i{position:absolute;right:16px;top:14px;pointer-events:none}
+select{appearance:none;width:100%;height:48px;padding:0 48px 0 12px;border:1px solid var(--edge);border-radius:var(--r);background:var(--raise)}
+fieldset.f{border:0;padding:0;margin:0;min-width:0}
+.lens{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lens label{position:relative;display:grid;place-items:center;height:48px;margin:0;border:1px solid var(--edge);border-radius:var(--r)}
+.lens input{appearance:none;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);margin:0;border-radius:var(--r);cursor:pointer}
+.lens label:has(:checked){background:var(--ink);border-color:var(--ink);color:var(--raise)}
+dialog .acts{margin-top:24px}
+
+main{padding-bottom:max(64px,env(safe-area-inset-bottom))}
+@media (min-width:73.75em){
+  .panel.quiet{min-height:398px}.quiet .sk-row{margin-top:64px}
+}
+@media (max-width:73.6875em){
+  .lead{gap:32px}
+  .detail dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .decide,.panel.alert{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:53.6875em){
+  .wrap{padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+  h1{font-size:1.75rem;line-height:1.2143}
+  .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding-block:12px 16px;min-height:0;align-items:center}
+  .header-actions{display:contents}
+  .brand{grid-area:1/1}#new-walk{grid-area:1/2}
+  .day{grid-column:1/-1}#nw-why{grid-column:1/-1}
+  .lead,.lead.offline{grid-template-columns:minmax(0,1fr);gap:8px}
+  .offline .risks ul{grid-template-columns:minmax(0,1fr)}
+  .alert .acts{flex-direction:row;gap:16px}.alert .hint{margin:0}
+  .sk-lanes{margin-top:32px}
+  .panel{padding:20px}.panel.alert{padding:18px}
+  .risks{padding-top:24px}
+  .sk-lanes>div{grid-template-columns:minmax(0,1fr)}.sk-lanes .sk-n{display:none}.sk-lanes span .sk{width:100%;margin:0!important;height:64px}.sk-lanes span .sk+.sk{display:none}
+}
+@media (max-width:29.9375em){
+  .picks{grid-template-columns:minmax(0,1fr)}
+  .panel>.acts .btn{flex:1 1 auto}
+  .decide .btn,.alert .btn{flex:1 1 auto}
+  .sk-row{flex-direction:column}.sk-row .sk{flex:none}
+  dialog{padding:20px}
+}
+@media (max-width:82.4375em){.near{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* Registering the embedded font from bytes makes it ready before first paint, so text never reflows. */
+document.fonts.add(new FontFace('Nunito Sans', Uint8Array.from(atob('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'), (c) => c.charCodeAt(0)), { weight: '400 800' }));
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-paw-print" viewBox="0 0 256 256"><path d="M236,108a24,24,0,1,1-24-24A24,24,0,0,1,236,108ZM68,108a24,24,0,1,0-24,24A24,24,0,0,0,68,108ZM92,84A24,24,0,1,0,68,60,24,24,0,0,0,92,84Zm72,0a24,24,0,1,0-24-24A24,24,0,0,0,164,84Zm48,100a44,44,0,0,1-61.1,40.55,60.15,60.15,0,0,0-45.8,0A44,44,0,0,1,67,145.34,31.33,31.33,0,0,0,81.91,126.6a48,48,0,0,1,92.18,0A31.34,31.34,0,0,0,189,145.34,44,44,0,0,1,212,184Zm-24,0a20,20,0,0,0-10.49-17.6l-.1-.06a55.22,55.22,0,0,1-26.37-33,24,24,0,0,0-46.08,0,55.21,55.21,0,0,1-26.37,33.05l-.1.06A20,20,0,0,0,88,204a19.77,19.77,0,0,0,7.8-1.58l.13,0a84,84,0,0,1,64.14,0l.13,0A19.77,19.77,0,0,0,168,204,20,20,0,0,0,188,184Z"/></symbol><symbol id="i-plus" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></symbol><symbol id="i-phone" viewBox="0 0 256 256"><path d="M224,154.8l-47.09-21.11-.18-.08a19.94,19.94,0,0,0-19,1.75,13.08,13.08,0,0,0-1.12.84l-22.31,19c-13-7.05-26.43-20.37-33.49-33.21l19.06-22.66a11.76,11.76,0,0,0,.85-1.15,20,20,0,0,0,1.66-18.83,1.42,1.42,0,0,1-.08-.18L101.2,32A20.06,20.06,0,0,0,80.42,20.15,60.27,60.27,0,0,0,28,80c0,81.61,66.39,148,148,148a60.27,60.27,0,0,0,59.85-52.42A20.06,20.06,0,0,0,224,154.8ZM176,204A124.15,124.15,0,0,1,52,80,36.29,36.29,0,0,1,80.48,44.46l18.82,42L80.14,109.28a12,12,0,0,0-.86,1.16A20,20,0,0,0,78,130.08c9.42,19.28,28.83,38.56,48.31,48A20,20,0,0,0,146,176.63a11.63,11.63,0,0,0,1.11-.85l22.43-19.07,42,18.81A36.29,36.29,0,0,1,176,204Z"/></symbol><symbol id="i-warning" viewBox="0 0 256 256"><path d="M240.26,186.1,152.81,34.23h0a28.74,28.74,0,0,0-49.62,0L15.74,186.1a27.45,27.45,0,0,0,0,27.71A28.31,28.31,0,0,0,40.55,228h174.9a28.31,28.31,0,0,0,24.79-14.19A27.45,27.45,0,0,0,240.26,186.1Zm-20.8,15.7a4.46,4.46,0,0,1-4,2.2H40.55a4.46,4.46,0,0,1-4-2.2,3.56,3.56,0,0,1,0-3.73L124,46.2a4.77,4.77,0,0,1,8,0l87.44,151.87A3.56,3.56,0,0,1,219.46,201.8ZM116,136V104a12,12,0,0,1,24,0v32a12,12,0,0,1-24,0Zm28,40a16,16,0,1,1-16-16A16,16,0,0,1,144,176Z"/></symbol><symbol id="i-arrow-clockwise" viewBox="0 0 256 256"><path d="M244,56v48a12,12,0,0,1-12,12H184a12,12,0,1,1,0-24H201.1l-19-17.38c-.13-.12-.26-.24-.38-.37A76,76,0,1,0,127,204h1a75.53,75.53,0,0,0,52.15-20.72,12,12,0,0,1,16.49,17.45A99.45,99.45,0,0,1,128,228h-1.37A100,100,0,1,1,198.51,57.06L220,76.72V56a12,12,0,0,1,24,0Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"/></symbol><symbol id="i-syringe" viewBox="0 0 256 256"><path d="M240.49,63.51l-48-48a12,12,0,0,0-17,17L191,48,168,71,136.49,39.51a12,12,0,1,0-17,17L123,60,41.86,141.17A19.86,19.86,0,0,0,36,155.31V203L15.51,223.51a12,12,0,0,0,17,17L53,220h47.72a19.86,19.86,0,0,0,14.14-5.86L196,133l3.51,3.52a12,12,0,0,0,17-17L185,88l23-23,15.51,15.52a12,12,0,1,0,17-17ZM99,196H60V157l14-14,17.51,17.52a12,12,0,0,0,17-17L91,126l11-11,17.51,17.52a12,12,0,0,0,17-17L119,98l21-21,39,39Z"/></symbol><symbol id="i-key" viewBox="0 0 256 256"><path d="M196,76a16,16,0,1,1-16-16A16,16,0,0,1,196,76Zm48,22.74A84.3,84.3,0,0,1,160.11,180H160a83.52,83.52,0,0,1-23.65-3.38l-7.86,7.87A12,12,0,0,1,120,188H108v12a12,12,0,0,1-12,12H84v12a12,12,0,0,1-12,12H40a20,20,0,0,1-20-20V187.31a19.86,19.86,0,0,1,5.86-14.14l53.52-53.52A84,84,0,1,1,244,98.74ZM202.43,53.57A59.48,59.48,0,0,0,158,36c-32,1-58,27.89-58,59.89a59.69,59.69,0,0,0,4.2,22.19,12,12,0,0,1-2.55,13.21L44,189v23H60V200a12,12,0,0,1,12-12H84V176a12,12,0,0,1,12-12h19l9.65-9.65a12,12,0,0,1,13.22-2.55A59.58,59.58,0,0,0,160,156h.08c32,0,58.87-26.07,59.89-58A59.55,59.55,0,0,0,202.43,53.57Z"/></symbol><symbol id="i-user-minus" viewBox="0 0 256 256"><path d="M256,136a12,12,0,0,1-12,12H204a12,12,0,0,1,0-24h40A12,12,0,0,1,256,136Zm-54.81,56.28a12,12,0,1,1-18.38,15.44C169.12,191.42,145,172,108,172c-28.89,0-55.46,12.68-74.81,35.72a12,12,0,0,1-18.38-15.44A124.08,124.08,0,0,1,63.5,156.53a72,72,0,1,1,89,0A124,124,0,0,1,201.19,192.28ZM108,148a48,48,0,1,0-48-48A48.05,48.05,0,0,0,108,148Z"/></symbol><symbol id="i-lock-simple" viewBox="0 0 256 256"><path d="M208,76H180V56A52,52,0,0,0,76,56V76H48A20,20,0,0,0,28,96V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V96A20,20,0,0,0,208,76ZM100,56a28,28,0,0,1,56,0V76H100ZM204,204H52V100H204Z"/></symbol><symbol id="i-arrow-u-up-left" viewBox="0 0 256 256"><path d="M236,144a68.07,68.07,0,0,1-68,68H80a12,12,0,0,1,0-24h88a44,44,0,0,0,0-88H61l27.52,27.51a12,12,0,0,1-17,17l-48-48a12,12,0,0,1,0-17l48-48a12,12,0,1,1,17,17L61,76H168A68.08,68.08,0,0,1,236,144Z"/></symbol><symbol id="i-copy" viewBox="0 0 256 256"><path d="M216,28H88A12,12,0,0,0,76,40V76H40A12,12,0,0,0,28,88V216a12,12,0,0,0,12,12H168a12,12,0,0,0,12-12V180h36a12,12,0,0,0,12-12V40A12,12,0,0,0,216,28ZM156,204H52V100H156Zm48-48H180V88a12,12,0,0,0-12-12H100V52H204Z"/></symbol></svg>
+<header class="wrap top">
+  <p class="brand"><svg class="i" aria-hidden="true"><use href="#i-paw-print"/></svg>Pawprint</p>
+  <p class="day">Tuesday, January 12 <span id="sync"></span></p>
+  <div class="header-actions">
+    <p id="nw-why" hidden></p>
+    <button class="btn" id="new-walk" type="button" data-key="new-walk" data-action="new-walk" aria-describedby="nw-why" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>New walk</button>
+  </div>
+</header>
+<main class="wrap">
+  <div id="note" role="status"></div>
+  <div id="app"></div>
+</main>
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <form id="form">
+    <h2 id="dlg-h">Book a walk for today</h2>
+    <p id="none-left" hidden>Every regular dog already has a walk today.</p>
+    <div id="fields">
+      <div class="f"><label for="dog">Dog</label><span class="sel"><select id="dog" name="dog" aria-describedby="dog-help"></select><svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg></span><p id="dog-help"></p></div>
+      <div class="f"><label for="start">Start time</label><span class="sel"><select id="start" name="start"></select><svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg></span></div>
+      <fieldset class="f"><legend>Length</legend><div class="lens">
+        <label><input type="radio" name="len" value="30">30 min</label>
+        <label><input type="radio" name="len" value="45" checked>45 min</label>
+        <label><input type="radio" name="len" value="60">60 min</label></div></fieldset>
+      <div class="f"><label for="by">Walker</label><span class="sel"><select id="by" name="by" aria-describedby="by-help"></select><svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg></span><p id="by-help" role="status"></p></div>
+    </div>
+    <div class="acts"><button class="btn solid" type="submit" id="add">Add to schedule</button><button class="btn" type="button" id="cancel">Cancel</button></div>
+  </form>
+</dialog>
+<script>
+// Minutes from midnight. Synthetic people, dogs, addresses and 555-01xx numbers.
+const T = (h, m = 0) => h * 60 + m;
+const DAY = { from: T(8), to: T(17) };
+
+const WALKERS = [
+  { id: 'bea', name: 'Bea Castellano', from: T(8), to: T(16), tel: '0110' },
+  { id: 'dov', name: 'Dov Abramson', from: T(8), to: T(14), tel: '0111' },
+  { id: 'femi', name: 'Femi Adeyemi', from: T(9), to: T(17), tel: '0112' },
+  { id: 'kit', name: 'Kit Holloway', from: T(8), to: T(16), tel: '0113' },
+  { id: 'marguerite', name: 'Marguerite Tran', from: T(10), to: T(17), tel: '0114' },
+  { id: 'sunil', name: 'Sunil Rao', from: T(8, 30), to: T(15), tel: '0115' },
+];
+
+// id, walker, start, minutes, dogs, breed, route, pickup, note, owner, owner phone
+const W = (id, by, start, len, dog, breed, route, pickup, note, owner, tel) =>
+  ({ id, by, start, len, dog, breed, route, pickup, note, owner, tel });
+const REGULARS = [
+  W('rufus', 'bea', T(8, 15), 45, 'Rufus', 'Beagle', 'Millpond loop', '41 Millpond Lane', 'Off leash only inside the fence.', 'Tomas Weir', '0120'),
+  W('hank', 'dov', T(8, 30), 60, 'Hank', 'Chocolate Labrador', 'Millpond loop', '6 Weir Court', 'Will swim. Towel is in the porch.', 'Adele Marsh', '0121'),
+  W('maple', 'kit', T(8, 30), 60, 'Maple', 'Golden retriever', 'Cooper’s Field', '29 Cooper Street', 'Bring the long line.', 'Joan Petrie', '0122'),
+  W('duke', 'sunil', T(9), 60, 'Duke', 'German shepherd', 'Quarry steps', '3 Quarry Road', 'Cross the road for other big dogs.', 'Leon Baptiste', '0123'),
+  W('ottoline', 'femi', T(9, 15), 60, 'Ottoline', 'Greyhound', 'Cooper’s Field', '12 Cooper Street', 'Coat on below 45°F.', 'Hester Quill', '0124'),
+  W('olive', 'bea', T(9, 30), 45, 'Olive, Gus', 'Two dachshunds', 'Ferry Street', '88 Ferry Street', 'Gus rides the last block in the bag.', 'Ines Calloway', '0125'),
+  W('dumpling', 'dov', T(10), 45, 'Dumpling', 'Pug', 'Ferry Street', '70 Ferry Street', 'Slow pace, rest at the benches.', 'Wes Okabe', '0126'),
+  W('peanut', 'kit', T(10, 15), 45, 'Peanut', 'Chihuahua mix', 'Ferry Street', '15 Ferry Street', 'Harness, never the collar.', 'Dana Fisk', '0127'),
+  W('figgy', 'marguerite', T(10, 30), 45, 'Figgy', 'Cockapoo', 'Juniper Hill', '9 Juniper Hill', 'Eats pine cones. Check the mouth.', 'Paul Engstrom', '0128'),
+  W('fern', 'sunil', T(10, 30), 45, 'Fern', 'Border collie', 'Quarry steps', '22 Quarry Road', 'Ball is in the blue tub.', 'Mina Sorrell', '0129'),
+  W('nell', 'femi', T(10, 45), 45, 'Nell', 'Whippet', 'Cooper’s Field', '5 Cooper Street', 'Nervous of buses. Use the back lane.', 'Carla Dunne', '0130'),
+  W('juno', 'bea', T(11, 15), 45, 'Juno', 'Miniature poodle', 'Canal path', '17 Lockside', 'Insulin at 12:30pm, given by the owner at home.', 'Marcus Bell', '0131'),
+  W('waffles', 'dov', T(11, 30), 45, 'Waffles', 'Corgi', 'Canal path', '52 Lockside', 'Barks at kayaks.', 'Gwen Iverson', '0132'),
+  W('bruno', 'marguerite', T(11, 30), 60, 'Bruno, Tilly', 'Two boxers', 'Cooper’s Field', '33 Cooper Street', 'Load Tilly first or Bruno sulks.', 'Rafael Stroud', '0133'),
+  W('moose', 'kit', T(12, 15), 60, 'Moose', 'Bernese mountain dog', 'Cooper’s Field', '20 Cooper Street', '104 lb and strong on the leash. Double clip.', 'Edie Lambert', '0134'),
+  W('pepper', 'bea', T(12, 45), 45, 'Pepper', 'Border terrier', 'Quarry steps', '8 Quarry Road', 'Digs under the gate. Latch it.', 'Noor Haddad', '0135'),
+  W('bandit', 'dov', T(12, 45), 45, 'Bandit', 'Jack Russell', 'Juniper Hill', '31 Juniper Hill', 'No squeaky toys.', 'Greta Olsen', '0136'),
+  W('pudding', 'marguerite', T(13, 15), 45, 'Pudding', 'Bulldog', 'Ferry Street', '104 Ferry Street', 'No stairs. Side entrance.', 'Hal Winslow', '0137'),
+  W('lottie', 'sunil', T(13, 45), 45, 'Lottie', 'Cavalier spaniel', 'Millpond loop', '14 Millpond Lane', 'Dry the ears after.', 'Yusuf Demir', '0138'),
+  W('ziggy', 'femi', T(14), 60, 'Ziggy', 'Vizsla', 'Canal path', '61 Lockside', 'Needs the full hour.', 'Tess Moran', '0139'),
+  W('clementine', 'bea', T(14, 30), 60, 'Clementine', 'Basset hound', 'Orchard Row', '18 Orchard Row', 'New lockbox fitted Sunday.', 'Ruth Whitcombe', '0140'),
+  W('scout', 'marguerite', T(15, 15), 45, 'Scout', 'Australian shepherd', 'Juniper Hill', '2 Juniper Hill', 'Home alone until 6:00pm. Refill the water.', 'Neil Partridge', '0141'),
+];
+
+// Regular clients without a walk today. Used by the New walk form.
+const CLIENTS = [
+  ['otis', 'Otis', 'Airedale terrier', 'Millpond loop', '7 Weir Court', 'Pulls toward ducks.', 'Lena Forsyth', '0142'],
+  ['winnie', 'Winnie', 'Shih tzu', 'Ferry Street', '46 Ferry Street', 'Carry over the grating.', 'Omar Vance', '0143'],
+  ['marlow', 'Marlow', 'Standard schnauzer', 'Quarry steps', '19 Quarry Road', 'Treats are in the left drawer.', 'Bridget Cole', '0144'],
+  ['beans', 'Beans', 'Terrier mix', 'Orchard Row', '27 Orchard Row', 'Side gate sticks. Push hard.', 'Ansel Roth', '0145'],
+];
+
+const $ = (s, r = document) => r.querySelector(s);
+const icon = (n) => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const fmt = (m) => `${Math.floor(m / 60) % 12 || 12}:${String(m % 60).padStart(2, '0')}${m < 720 ? 'am' : 'pm'}`;
+const hr = (m) => `${(m / 60) % 12 || 12}${m < 720 ? 'am' : 'pm'}`;
+const first = (name) => name.split(' ')[0];
+const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+const list = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`);
+const both = (dog) => dog.replace(', ', ' and ');
+const tel = (n) => `tel:+1503555${n}`;
+const call = (name, n, cls = '') => `<a class="btn ${cls}" href="${tel(n)}">${icon('phone')}Call ${name}</a>`;
+const wide = matchMedia('(min-width: 73.75em)');
+
+const NOW = T(11, 42), RETRIED = T(11, 48), RECOVERED = T(11, 49), EARLY = T(7, 10);
+let S, past = [], recovered = false, timer = 0;
+
+/* ---------- model ---------- */
+const today = () => {
+  const walks = structuredClone(REGULARS);
+  const w = (id) => walks.find((x) => x.id === id);
+  Object.assign(w('juno'), { began: T(11, 33), due: { at: T(12, 30), what: 'insulin' } });
+  Object.assign(w('moose'), { by: null, away: { femi: 6, sunil: 19 }, known: { femi: 9, sunil: 4 } });
+  Object.assign(w('clementine'), { code: T(10, 55) });
+  return walks;
+};
+function model(mode) {
+  const walkers = structuredClone(WALKERS);
+  if (mode === 'empty') return { mode: 'live', now: EARLY, walkers, walks: [], open: null, pick: null, note: '' };
+  walkers.find((w) => w.id === 'kit').sick = T(11, 20);
+  return {
+    mode: mode === 'loading' ? 'loading' : mode === 'error' ? 'offline' : 'live',
+    now: mode === 'default' && recovered ? RECOVERED : NOW,
+    walkers, walks: today(), open: null, pick: null, note: '', allDone: false,
+  };
+}
+const who = (id) => S.walkers.find((w) => w.id === id);
+const begin = (w) => w.began ?? w.start;
+const end = (w) => begin(w) + w.len;
+const phase = (w) => (!w.by ? 'open' : S.now < begin(w) ? 'next' : S.now < end(w) ? 'out' : 'done');
+const off = (p) => p.sick ?? p.to;
+const walksOf = (id) => S.walks.filter((w) => w.by === id).sort((a, b) => begin(a) - begin(b));
+const free = (p, a, b) => p.from <= a && off(p) >= b && !walksOf(p.id).some((w) => begin(w) < b && end(w) > a);
+const freeUntil = (p, a) => Math.min(off(p), ...walksOf(p.id).map(begin).filter((t) => t >= a));
+const freeIn = (h) => S.walkers.filter((p) => free(p, Math.max(h, S.now < h + 60 ? S.now : h), h + 60)).length;
+const hours = () => Array.from({ length: (DAY.to - DAY.from) / 60 }, (_, i) => DAY.from + i * 60);
+
+function risks() {
+  const r = [];
+  for (const w of S.walks) {
+    if (!w.by) r.push({ kind: 'open', w, at: w.start });
+    if (w.due && !w.settled && phase(w) === 'out') r.push({ kind: 'late', w, at: w.due.at });
+    if (w.code && !w.settled) r.push({ kind: 'code', w, at: w.start });
+  }
+  return r.sort((a, b) => a.at - b.at);
+}
+const atRisk = (w) => risks().some((r) => r.w === w);
+const options = (w) => S.walkers.filter((p) => free(p, w.start, w.start + w.len))
+  .sort((a, b) => (w.away?.[a.id] ?? 0) - (w.away?.[b.id] ?? 0)).slice(0, 4);
+function picked(w) { const o = options(w); return o.find((p) => p.id === S.pick) || o[0]; }
+
+function statusOf(p) {
+  if (p.sick && S.now >= p.sick) return `Off sick since ${fmt(p.sick)}`;
+  if (S.now < p.from) return `Starts ${fmt(p.from)}`;
+  if (S.now >= p.to) return `Finished ${fmt(p.to)}`;
+  const out = walksOf(p.id).find((w) => phase(w) === 'out');
+  return out ? `Out until ${fmt(end(out))}` : `Free until ${fmt(freeUntil(p, S.now))}`;
+}
+function tally() {
+  const c = { done: 0, out: 0, next: 0, open: 0 };
+  S.walks.forEach((w) => c[phase(w)]++);
+  return [c.done && `${c.done} done`, c.out && `${c.out} ${S.mode === 'offline' ? 'out' : 'out now'}`, c.next && `${c.next} to come`,
+    c.open && `${c.open} without a walker`].filter(Boolean);
+}
+
+/* ---------- lead: next action and risks ---------- */
+const riskText = (r) => {
+  const { w } = r, by = w.by && who(w.by);
+  if (r.kind === 'late') return {
+    icon: 'syringe', head: `${w.dog} is due home ${w.due.at - end(w)} minutes before ${w.due.what}`,
+    body: `${by.name} picked up ${w.began - w.start} minutes late. Back ${fmt(end(w))}, ${w.due.what} at ${fmt(w.due.at)}.`,
+    call: [first(by.name), by.tel], todo: `Check that ${first(by.name)} is heading back.`, mark: 'Mark confirmed', said: `${first(by.name)} confirmed ${w.dog} will be home by ${fmt(end(w))}.`,
+  };
+  if (r.kind === 'code') return {
+    icon: 'key', head: `${w.dog}’s lockbox code is missing`,
+    body: `${by.name} needs it for ${fmt(w.start)}. ${w.owner} hasn’t replied since ${fmt(w.code)}.`,
+    call: [first(w.owner), w.tel], todo: `Get it in time for ${first(by.name)} to open the door.`, mark: 'Mark received', said: `${w.dog}’s lockbox code is in.`,
+  };
+  const o = options(w)[0];
+  return {
+    icon: 'user-minus', head: `${both(w.dog)} has no walker at ${fmt(w.start)}`,
+    body: o ? `${o.name} is free${w.away ? ` and closest, ${w.away[o.id]} minutes away` : ''}. ${S.mode === 'offline' ? 'Set it up by phone, then assign once the schedule is back.' : ''}`
+      : 'Nobody is free for the whole walk. Call the owner to move it.',
+    call: o ? [first(o.name), o.tel] : [first(w.owner), w.tel],
+  };
+};
+
+function riskRow(r) {
+  const t = riskText(r);
+  return `<li class="risk"><span class="risk-i">${icon(t.icon)}</span><div>
+    <h3>${t.head}</h3><p>${t.body}</p>
+    <div class="acts">${call(t.call[0], t.call[1])}${t.mark && S.mode === 'live'
+      ? `<button class="btn" data-key="mark-${r.w.id}" data-do="settle" data-id="${r.w.id}">${icon('check')}${t.mark}</button>` : ''}</div>
+  </div></li>`;
+}
+
+function openPanel(w) {
+  const o = options(w), p = picked(w);
+  const kit = S.walkers.find((x) => x.sick);
+  const why = w.id === 'moose' && kit ? `${kit.name} went home sick at ${fmt(kit.sick)}. ` : '';
+  const about = `${both(w.dog)} is a ${w.breed}. ${w.note}`;
+  if (!p) return `<p class="lede">${why}${about} Nobody is free for the whole walk, so call the owner to move it.</p>
+    <div class="acts">${call(first(w.owner), w.tel, 'solid')}</div>`;
+  const spare = hours().filter((h) => h < w.start + w.len && h + 60 > w.start);
+  w.by = p.id; const after = spare.map(freeIn); w.by = null;
+  const left = after.map((n, i) => `${i ? n || 'none' : n ? `${plural(n, 'walker')} free` : 'nobody free'} at ${hr(spare[i])}`);
+  const leave = w.away && w.start - w.away[p.id];
+  return `<p class="lede">${why}${about}</p>
+    <fieldset class="picks"><legend>Who can take it</legend>${o.map((x) => `
+      <label class="pick"><input type="radio" name="pick" value="${x.id}" data-key="pick-${x.id}"${x === p ? ' checked' : ''}>
+        <span class="pick-n">${x.name}${x === p ? icon('check') : ''}</span>
+        <span>${w.away ? `${w.away[x.id]} min away, walked ${both(w.dog)} ${w.known[x.id]} times` : `Shift ends ${fmt(x.to)}`}</span>
+        <span>Free until ${fmt(freeUntil(x, w.start))}</span></label>`).join('')}</fieldset>
+    <div class="decide"><p>${leave ? `${first(p.name)} has to set off by <b>${fmt(leave)}</b>, ${leave - S.now} minutes from now. ` : ''}That leaves ${list(left)}.</p>
+    <div class="acts"><button class="btn solid" data-key="assign" data-do="assign" data-id="${w.id}">Assign ${first(p.name)}</button>${call(first(p.name), p.tel)}</div></div>`;
+}
+
+function lead() {
+  const R = S.mode === 'loading' ? [] : risks();
+  const h1 = (t) => `<h1 id="top" tabindex="-1">${t}</h1>`;
+  if (S.mode === 'loading') return `<section class="panel quiet" role="status">
+      <p class="tag">Loading</p>${h1('Getting today’s walks')}
+      <p class="lede">Bookings, shifts and walker check-ins are on their way.</p>
+      <div class="sk-row" aria-hidden="true"><i class="sk"></i><i class="sk"></i></div><i class="sk sk-b" aria-hidden="true"></i></section>
+    <section class="risks" aria-hidden="true"><i class="sk sk-h"></i>${'<i class="sk sk-t"></i><i class="sk sk-s"></i><i class="sk sk-b"></i>'.repeat(2)}</section>`;
+  if (S.mode === 'offline') return `<section class="panel alert" role="alert"><div><p class="tag">${icon('lock-simple')}Schedule is read-only</p>${h1('The schedule isn’t connecting')}
+      <p class="lede">You’re looking at the copy saved at ${fmt(S.now)}. Bookings and assignments are off until it reconnects. Walkers keep today’s list on their phones, and calls still work.</p></div>
+      <div class="acts"><button class="btn solid" data-key="retry" data-action="retry" data-do="retry">${icon('arrow-clockwise')}Retry</button><p class="hint">Last tried ${fmt(RETRIED)}</p></div></section>
+    <section class="risks" aria-labelledby="rh"><h2 id="rh">${plural(R.length, 'active risk')} as of ${fmt(S.now)}</h2><ul>${R.map(riskRow).join('')}</ul></section>`;
+  if (!S.walks.length) {
+    const soon = Math.min(...S.walkers.map((p) => p.from)), f = S.walkers.filter((p) => p.from === soon);
+    return `<section class="panel"><p class="tag">Next action</p>${h1('No walks booked today')}
+      <p class="lede">Last Tuesday’s ${REGULARS.length} regular walks are ready to copy over with the same walkers and times. To start from scratch, use New walk.</p>
+      <div class="acts"><button class="btn solid" data-key="copy" data-do="copy">${icon('copy')}Copy last Tuesday’s walks</button></div></section>
+    <section class="risks" aria-labelledby="rh"><h2 id="rh">No active risks</h2>
+      <p class="calm">All ${S.walkers.length} walkers are on shift today. ${list(f.map((p) => p.name))} start first, at ${fmt(soon)}.</p></section>`;
+  }
+  const [n, ...rest] = R;
+  let body;
+  if (!n) {
+    const nx = S.walks.filter((w) => phase(w) === 'next').sort((a, b) => a.start - b.start)[0];
+    body = `${h1('Nothing needs you right now')}<p class="lede">Every walk has a walker. ${nx ? `Next out is ${both(nx.dog)} at ${fmt(nx.start)} with ${who(nx.by).name}.` : 'No more walks go out today.'}</p>`;
+  } else if (n.kind === 'open') body = h1(riskText(n).head) + openPanel(n.w);
+  else {
+    const t = riskText(n);
+    body = `${h1(t.head)}<p class="lede">${t.body} ${t.todo}</p><div class="acts">${call(t.call[0], t.call[1], 'solid')}<button class="btn" data-key="mark-${n.w.id}" data-do="settle" data-id="${n.w.id}">${icon('check')}${t.mark}</button></div>`;
+  }
+  return `<section class="panel"><p class="tag">Next action</p>${body}</section>
+    <section class="risks" aria-labelledby="rh"><h2 id="rh">${rest.length ? plural(rest.length, 'more active risk') : n ? 'No other active risks' : 'No active risks'}</h2>
+      ${rest.length ? `<ul>${rest.map(riskRow).join('')}</ul>` : `<p class="calm">${n ? 'Everything else on today’s schedule has a walker and a way in.' : `${S.walkers.filter((p) => S.now < off(p)).length} of ${S.walkers.length} walkers are on today’s shifts.`}</p>`}</section>`;
+}
+
+/* ---------- walk details, shared by board and agenda ---------- */
+const word = (w) => ({ done: 'Done', out: S.mode === 'offline' ? 'Out' : 'Out now', next: fmt(w.start), open: fmt(w.start) }[phase(w)]);
+const long = (w) => ({
+  done: `Back ${fmt(end(w))}`, out: `Back ${fmt(end(w))}`, next: `Until ${fmt(end(w))}`, open: 'Unassigned',
+}[phase(w)]);
+const detail = (w) => `<div class="detail" id="detail" role="group" aria-label="Details for ${both(w.dog)}">
+  <dl><div><dt>${both(w.dog)}</dt><dd>${w.breed}. ${w.note}</dd></div>
+  <div><dt>Time</dt><dd>${fmt(begin(w))} to ${fmt(end(w))}, ${w.len} minutes${w.began ? `. Booked for ${fmt(w.start)}` : ''}</dd></div>
+  <div><dt>Pickup and route</dt><dd>${w.pickup}, then ${w.route}</dd></div>
+  <div><dt>Owner</dt><dd>${w.owner}</dd></div></dl>
+  <div class="acts">${call('owner', w.tel)}<button class="btn" data-key="close" data-do="open" data-id="${w.id}">Close details</button></div></div>`;
+const walkBtn = (w, cls, inner) => `<button class="${cls} ${phase(w)}${atRisk(w) ? ' risky' : ''}" data-key="walk-${w.id}" data-do="open" data-id="${w.id}"
+  aria-expanded="${S.open === w.id}"${S.open === w.id ? ' aria-controls="detail"' : ''}>${inner}</button>`;
+
+/* ---------- desktop board ---------- */
+const X = (m) => (((m - DAY.from) / (DAY.to - DAY.from)) * 100).toFixed(3) + '%';
+const L = (m) => (((m) / (DAY.to - DAY.from)) * 100).toFixed(3) + '%';
+function bar(w) {
+  const p = w.by && who(w.by);
+  return `<li style="left:${X(begin(w))};width:${L(w.len)}">${walkBtn(w, 'bar', `<b>${atRisk(w) ? icon('warning') : ''}${w.dog}</b><span>${word(w)}</span>
+    <span class="vh">, ${fmt(begin(w))} to ${fmt(end(w))}, ${p ? p.name : 'no walker'}${atRisk(w) ? ', active risk' : ''}</span>`)}</li>`;
+}
+function board() {
+  const opened = S.walks.find((w) => w.id === S.open);
+  const lane = (name, sub, walks, band = '', cls = '') => `<li class="lane ${cls}"><div class="who"><h3>${name}</h3><p>${sub}</p></div>
+    <div class="track">${band}<ul>${walks.map(bar).join('')}</ul></div>${opened && walks.includes(opened) ? detail(opened) : ''}</li>`;
+  const un = S.walks.filter((w) => !w.by), nx = S.mode === 'live' && risks()[0];
+  const ghost = nx && nx.kind === 'open' && picked(nx.w);
+  const lanes = S.walkers.map((p) => {
+    const a = off(p);
+    const band = `<i class="band" style="left:${X(p.from)};width:${L(a - p.from)}"></i>`
+      + (!S.walks.length ? `<span class="shift" style="left:${X(p.from)}">${fmt(p.from)} to ${fmt(p.to)}</span>` : '')
+      + (ghost === p ? `<span class="ghost" aria-hidden="true" style="left:${X(nx.w.start)};width:${L(nx.w.len)}"><b>${nx.w.dog}</b>If assigned</span>` : '');
+    return lane(p.name, S.walks.length ? statusOf(p) : 'No walks yet', walksOf(p.id), band, p.sick ? 'gone' : '');
+  });
+  if (un.length) lanes.unshift(lane('Needs a walker', plural(un.length, 'walk'), un, '', 'need'));
+  const showNow = S.now >= DAY.from && S.now < DAY.to;
+  return `<div class="board"><div class="axis"><span class="who">Hour</span><div class="track" aria-hidden="true">${hours().map((h) => `<span${S.now > h && S.now < h + 60 ? ' class="near"' : ''} style="left:${X(h)}">${hr(h)}</span>`).join('')}
+      ${showNow ? `<b class="nowtag" style="left:${X(S.now)}">${fmt(S.now)}</b>` : ''}</div></div>
+    <div class="cover"><h3 class="who">Walkers free all hour</h3><ul class="track">${hours().filter((h) => h + 60 > S.now).map((h) => {
+      const n = freeIn(h), cur = S.now > h; return `<li style="left:${X(cur ? S.now : h)}" class="${cur ? 'cur' : ''}${n ? '' : ' zero'}"><span class="vh">${cur ? fmt(S.now) : hr(h)} </span>${n ? `${n} free` : 'None free'}</li>`; }).join('')}</ul></div>
+    <ul class="lanes">${showNow ? `<li class="nowline" aria-hidden="true"><i style="left:${X(S.now)}"></i></li>` : ''}${lanes.join('')}</ul></div>`;
+}
+
+/* ---------- phone and tablet agenda ---------- */
+function row(w) {
+  const p = w.by && who(w.by);
+  return `<li>${walkBtn(w, 'row', `<span class="t">${fmt(begin(w))}</span><b class="d">${atRisk(w) ? icon('warning') : ''}${both(w.dog)}</b><span class="s">${long(w)}${icon('caret-down')}</span>
+    <span class="p">${p ? p.name : 'No walker yet'}, ${w.route}</span>`)}${S.open === w.id ? detail(w) : ''}</li>`;
+}
+function agenda() {
+  const by = (f) => S.walks.filter(f).sort((a, b) => begin(a) - begin(b));
+  const done = by((w) => phase(w) === 'done'), out = by((w) => phase(w) === 'out'), next = by((w) => ['next', 'open'].includes(phase(w)));
+  const group = (title, side, walks) => `<li class="grp"><div class="gh"><h3>${title}</h3><p>${side}</p></div><ul>${walks.map(row).join('')}</ul></li>`;
+  const cov = (h) => { const n = freeIn(h); return n ? `${plural(n, 'walker')} free all hour` : 'No walker free all hour'; };
+  return `${done.length ? `<details class="done"${S.allDone ? ' open' : ''}><summary data-key="done">${icon('caret-down')}${done.length} done by ${fmt(Math.max(...done.map(end)))}</summary><ul>${done.map(row).join('')}</ul></details>` : ''}
+    <ol class="spine">${out.length ? group(S.mode === 'offline' ? `Out at ${fmt(S.now)}` : `Out now, ${fmt(S.now)}`, `${plural(S.walkers.filter((p) => free(p, S.now, S.now + 1)).length, 'walker')} free`, out) : ''}
+    ${hours().filter((h) => next.some((w) => Math.floor(w.start / 60) * 60 === h)).map((h) => group(hr(h), cov(h), next.filter((w) => Math.floor(w.start / 60) * 60 === h))).join('')}</ol>`;
+}
+const strip = () => `<h3 class="sub">Walkers free all hour</h3><ul class="strip">${hours().filter((h) => h + 60 > S.now).map((h) => `<li>${hr(h)}<b>${freeIn(h) || 'None'}</b></li>`).join('')}</ul>`;
+const roster = () => `<section class="roster" aria-labelledby="ch"><h2 id="ch">Walker coverage</h2>${S.walks.length ? '' : strip()}<ul>${S.walkers.map((p) =>
+  `<li><b>${p.name}</b><span>${S.now < p.from ? `${fmt(p.from)} to ${fmt(p.to)}` : statusOf(p)}</span></li>`).join('')}</ul></section>`;
+
+function schedule() {
+  if (S.mode === 'loading') return `<section class="sched" aria-hidden="true"><i class="sk sk-h"></i><div class="sk-lanes">${Array.from({ length: 7 }, (_, i) =>
+    `<div><i class="sk sk-n"></i><span><i class="sk" style="margin-left:${[42, 2, 6, 14, 4, 24, 9][i]}%"></i>${i ? '<i class="sk"></i><i class="sk"></i><i class="sk"></i>' : ''}</span></div>`).join('')}</div></section>`;
+  const t = tally(), saved = S.mode === 'offline';
+  const head = `<div class="sh"><h2 id="sh">Today’s walks${saved ? `, saved ${fmt(S.now)}` : ''}</h2><p>${S.walks.length ? `${plural(S.walks.length, 'walk')}, ${t.length > 1 ? list(t) : t[0].replace(/^\d+/, 'all')}` : 'Shifts are set and waiting for walks'}</p>${
+    wide.matches ? '<p class="key">Pale bands show shift hours</p>' : ''}</div>`;
+  if (wide.matches) return `<section class="sched" aria-labelledby="sh">${head}${board()}</section>`;
+  return `${S.walks.length ? `<section class="sched" aria-labelledby="sh">${head}${agenda()}</section>` : ''}${roster()}`;
+}
+
+/* ---------- render ---------- */
+function render(focus) {
+  const key = focus || document.activeElement?.dataset?.key;
+  document.body.dataset.mode = S.mode;
+  const app = $('#app');
+  app.setAttribute('aria-busy', S.mode === 'loading');
+  $('#sync').textContent = { live: `Live at ${fmt(S.now)}`, loading: 'Connecting', offline: `Not syncing since ${fmt(S.now)}` }[S.mode];
+  const nw = $('#new-walk'), why = $('#nw-why'), lock = S.mode !== 'live';
+  nw.disabled = lock;
+  why.hidden = !lock;
+  why.textContent = S.mode === 'offline' ? 'New walk is off while the schedule is read-only' : lock ? 'New walk opens when today’s walks load' : '';
+  app.innerHTML = `<div class="lead ${S.mode}">${lead()}</div>${schedule()}`;
+  if (key) (key === 'top' ? $('#top') : $(`[data-key="${key}"]`))?.focus({ preventScroll: key !== 'top' });
+}
+function say(text) {
+  S.note = text;
+  $('#note').innerHTML = text ? `<p>${icon('check')}<span>${text}</span></p>${past.length ? `<button class="btn" data-do="undo">${icon('arrow-u-up-left')}Undo</button>` : ''}` : '';
+}
+function change(text, fn) { past.push(structuredClone(S)); fn(); S.open = null; render('top'); say(text); }
+
+const acts = {
+  open(id) { S.open = S.open === id ? null : id; render(`walk-${id}`); },
+  assign(id) {
+    const w = S.walks.find((x) => x.id === id), p = picked(w);
+    change(`${both(w.dog)} is with ${p.name} at ${fmt(w.start)}.`, () => { w.by = p.id; S.pick = null; });
+  },
+  settle(id) {
+    const r = risks().find((x) => x.w.id === id && x.kind !== 'open');
+    change(riskText(r).said, () => { r.w.settled = true; });
+  },
+  copy() { change(`${REGULARS.length} walks copied from last Tuesday.`, () => { S.walks = structuredClone(REGULARS); }); },
+  undo() { S = past.pop(); render('top'); say(''); },
+  retry() {
+    recovered = true; location.hash = '#state=loading';
+    timer = setTimeout(() => { location.hash = '#state=default'; }, 1100);
+  },
+};
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-do]');
+  if (b && !b.disabled) acts[b.dataset.do](b.dataset.id);
+});
+document.addEventListener('change', (e) => {
+  if (e.target.name === 'pick') { S.pick = e.target.value; render(`pick-${S.pick}`); }
+});
+document.addEventListener('toggle', (e) => { if (e.target.matches?.('.done')) S.allDone = e.target.open; }, true);
+wide.addEventListener('change', () => render());
+
+/* ---------- new walk form ---------- */
+const dlg = $('#dlg'), form = $('#form');
+const slot = () => { const s = +form.start.value, l = +form.len.value; return [s, s + l]; };
+function fillWalkers() {
+  const [a, b] = slot(), keep = form.by.value, f = S.walkers.filter((p) => free(p, a, b));
+  form.by.innerHTML = f.map((p) => `<option value="${p.id}">${p.name}</option>`).join('') + '<option value="">Decide later</option>';
+  form.by.value = f.some((p) => p.id === keep) ? keep : f[0]?.id ?? '';
+  $('#by-help').textContent = f.length ? `${plural(f.length, 'walker')} free from ${fmt(a)} to ${fmt(b)}` : `Nobody is free from ${fmt(a)} to ${fmt(b)}. It will show as an active risk.`;
+}
+function fillDog() {
+  const c = CLIENTS.find((x) => x[0] === form.dog.value);
+  $('#dog-help').textContent = `${c[2]}. Pickup at ${c[4]}, usual route ${c[3]}.`;
+}
+$('#new-walk').addEventListener('click', () => {
+  const used = new Set(S.walks.map((w) => w.id)), dogs = CLIENTS.filter((c) => !used.has(c[0]));
+  form.dog.innerHTML = dogs.map((c) => `<option value="${c[0]}">${c[1]}</option>`).join('');
+  $('#none-left').hidden = !!dogs.length; $('#fields').hidden = $('#add').hidden = !dogs.length;
+  if (dogs.length) {
+    const from = Math.max(DAY.from, Math.ceil((S.now + 15) / 15) * 15);
+    form.start.innerHTML = Array.from({ length: (T(16, 30) - from) / 15 }, (_, i) => from + i * 15).map((m) => `<option value="${m}">${fmt(m)}</option>`).join('');
+    form.len.value = '45'; fillDog(); fillWalkers();
+  }
+  dlg.showModal();
+});
+form.dog.addEventListener('change', fillDog);
+form.start.addEventListener('change', fillWalkers);
+form.addEventListener('change', (e) => { if (e.target.name === 'len') fillWalkers(); });
+$('#cancel').addEventListener('click', () => dlg.close());
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const c = CLIENTS.find((x) => x[0] === form.dog.value), [a] = slot(), by = form.by.value || null, len = +form.len.value;
+  dlg.close();
+  change(`${c[1]} is booked for ${fmt(a)} ${by ? `with ${who(by).name}` : 'and still needs a walker'}.`,
+    () => S.walks.push(W(c[0], by, a, len, c[1], c[2], c[3], c[4], c[5], c[6], c[7])));
+});
+
+/* ---------- states from the URL ---------- */
+function route(moved) {
+  const s = /state=(\w+)/.exec(location.hash)?.[1], mode = ['loading', 'empty', 'error'].includes(s) ? s : 'default';
+  if (mode !== 'loading' && mode !== 'default') { clearTimeout(timer); recovered = false; }
+  if (dlg.open) dlg.close();
+  const back = moved === true && recovered && mode === 'default';
+  S = model(mode); past = [];
+  render(back ? 'top' : undefined); say(back ? `The schedule is back. Live at ${fmt(S.now)}.` : '');
+  if (mode === 'default') recovered = false;
+}
+addEventListener('hashchange', () => route(true));
+route();
+</script>
+</body>
+</html>

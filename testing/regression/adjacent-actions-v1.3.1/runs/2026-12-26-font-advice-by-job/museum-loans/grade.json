@@ -1,0 +1,56 @@
+{
+  "slug": "museum-loans",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.3,
+    "originality": 8.3,
+    "craft": 8,
+    "functionality": 8.6
+  },
+  "weightedScore": 8.29,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "The caption says white marks show each concern, but the stars, horizon ring and legs are white too, and the two lifted seams at A touch the end stars of Cassiopeia. They read as part of the constellation until the text is checked, more so on the phone where the drawing is small.",
+      "evidence": "rendered/default-1280x800.png and rendered/default-390x844.png, globe drawing at mark A and the caption under it. The same drawing appears in both error images."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "The error card loses some alignment. Its heading hangs to the right of the lock icon while the text under it starts at the card edge, and the taller card leaves a plain green gap of about 140 px under the object facts.",
+      "evidence": "rendered/error-1280x800.png, card heading and the lower left of the green header."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "A faint horizontal hairline crosses the white horizon ring at its left and right ends, a leftover join in the drawing.",
+      "evidence": "rendered/default-1280x800.png, near x 395, y 983. Also visible at both sizes in the error images when enlarged."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "Approve transfer moves from first place in default to last place in error, below a new button. The new order is sensible and the locked button is explained, but a registrar who knows the first layout has to look for it again.",
+      "evidence": "rendered/default-1280x800.png compared with rendered/error-1280x800.png, action card."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "Some small icons do not say what they mean. A magnifying glass beside the travel clearance suggests search, and the repeated hourglass on all six loading steps fills in at its small size.",
+      "evidence": "rendered/default-1280x800.png, second fact in the header. rendered/loading-1280x800.png, step markers."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "The page answers the registrar's question first: what the object is, whether it can be approved and what else can be done. The custody chain then runs as one spine, split by who is responsible, with the condition record placed at the step that produced it. The drawn globe is the standout. Its three lettered marks sit where the text says they are, beside Cassiopeia, below the tilted equator and at the north pivot. Dates, crate, seal, names and the count of three concerns agree in every place they appear, and the five hour drive plus 24 hour rest fits the 14:00 arrival check. The four states are truthful and easy to tell apart. The findings are about small legibility and layout details, so none of them blocks the result.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

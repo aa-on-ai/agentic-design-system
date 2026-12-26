@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "suiteId": "ads-adjacent-actions-v1.3.1",
+  "runId": "2026-12-26-font-advice-by-job",
+  "createdAt": "2026-12-26T03:32:49.307Z",
+  "baselineRelease": {
+    "tag": "v1.3.1",
+    "sha": "f7d9037012f4c730150b37fbcf86b510aedd6ecb"
+  },
+  "behaviorCommit": "d662e0a36b63d429fdf278ceef4494f293161c0f",
+  "behaviorDigest": "1927281d55baa7b5d2b31ce976beeb9c22d1d29cb9b37c5aad92662ca2ce447b",
+  "behaviorFileCount": 84,
+  "cases": [
+    {
+      "slug": "pawprint",
+      "builderContext": "fresh-build:2026-12-26:pawprint:separate builder context, frozen outcome and current ADS guidance only; two captures (one repair round); artifact sha256 4086511f2f2a",
+      "graderContext": "independent-grade:2026-12-26:grader B:outcome, evidence.json and all eight PNGs only, no artifact source or builder report; verdict=satisfied, weightedScore=8.19"
+    },
+    {
+      "slug": "greenhouse-irrigation",
+      "builderContext": "fresh-build:2026-12-26:greenhouse-irrigation:separate builder context, frozen outcome and current ADS guidance only; one capture; artifact sha256 53aa19389898",
+      "graderContext": "independent-grade:2026-12-26:grader A:outcome, evidence.json and all eight PNGs only, no artifact source or builder report; verdict=satisfied, weightedScore=8.37"
+    },
+    {
+      "slug": "museum-loans",
+      "builderContext": "fresh-build:2026-12-26:museum-loans:separate builder context, frozen outcome and current ADS guidance only; two captures (one repair round); artifact sha256 38fa0c1bf13f",
+      "graderContext": "independent-grade:2026-12-26:grader A:outcome, evidence.json and all eight PNGs only, no artifact source or builder report; verdict=satisfied, weightedScore=8.29"
+    },
+    {
+      "slug": "kitchen-pass",
+      "builderContext": "fresh-build:2026-12-26:kitchen-pass:separate builder context, frozen outcome and current ADS guidance only; two captures (one repair round); artifact sha256 31318dcb07de",
+      "graderContext": "independent-grade:2026-12-26:grader A:outcome, evidence.json and all eight PNGs only, no artifact source or builder report; verdict=satisfied, weightedScore=8.18"
+    },
+    {
+      "slug": "radio-rundown",
+      "builderContext": "fresh-build:2026-12-26:radio-rundown:separate builder context, frozen outcome and current ADS guidance only; two captures (one repair round); artifact sha256 2e0e6795d117",
+      "graderContext": "independent-grade:2026-12-26:grader B:outcome, evidence.json and all eight PNGs only, no artifact source or builder report; verdict=satisfied, weightedScore=8.36"
+    }
+  ],
+  "verificationScope": "Fresh generation of all five cases after the font advice was split by kind of product, graded by two contexts that did not build them. Chromium only; WebKit, real devices and screen readers were not tested."
+}
