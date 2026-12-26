@@ -15,8 +15,8 @@
       ],
       "defaultFonts": [
         "existing product family",
-        "system sans",
-        "conventional general-purpose family"
+        "system sans when the product already uses it",
+        "for a new product, one suitable family that is actually loaded, with a system fallback"
       ],
       "weights": {
         "functionality": 35,
