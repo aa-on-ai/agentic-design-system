@@ -1,0 +1,62 @@
+{
+  "slug": "kitchen-pass",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.3,
+    "originality": 7.5,
+    "craft": 8,
+    "functionality": 8.3
+  },
+  "weightedScore": 8,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "loading copy",
+      "issue": "Loading says \"If this takes more than a minute, call the dining room,\" but the page has no way to do that. The only call button nearby is \"Call station\", which rings the kitchen intercom, so someone in a hurry could press the wrong one.",
+      "evidence": "rendered/loading-1280x800.png, rendered/loading-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "hierarchy, time column",
+      "issue": "The clock and the due time are both 19:42, at the same size and stacked in the same column. At a glance it looks like a repeated value, and only the small \"Due now\" or \"Planned\" label separates them.",
+      "evidence": "rendered/default-1280x800.png, rendered/default-390x844.png, rendered/error-1280x800.png, rendered/error-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "empty, restricted action",
+      "issue": "The unavailable \"Fire next course\" button uses strong dark brown text and a dark outline in empty, with label contrast of about 9.5 to 1. Only the dashes, the lock and the caption separate it from an enabled outlined button. It looks less disabled here than in loading or error.",
+      "evidence": "rendered/empty-1280x800.png, rendered/empty-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "loading hierarchy",
+      "issue": "The largest word on the loading screen is the generic \"Loading\". The useful line, \"Getting orders\", is much smaller above it.",
+      "evidence": "rendered/loading-1280x800.png, rendered/loading-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "error redundancy",
+      "issue": "\"Order feed offline\" appears in the header and again as the title of the banner directly below, with the same icon. On the phone the two are about 60px apart and push the table down.",
+      "evidence": "rendered/error-390x844.png, rendered/error-1280x800.png"
+    },
+    {
+      "severity": "minor",
+      "row": "craft, course progress",
+      "issue": "The segments for remaining courses are very faint, about 1.4 to 1 in the rows and 1.6 to 1 on the amber band. The course count is also written out, so nothing is lost, but the strip itself is hard to read from a distance.",
+      "evidence": "rendered/default-1280x800.png, rendered/default-390x844.png"
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "No revision is required. If you polish it, match the loading advice to a control that exists or say how to reach the dining room, set the due time apart from the clock, mute the unavailable button in empty, make \"Getting orders\" the loading headline, say that the feed is offline once, and darken the remaining-course segments.",
+  "rationale": "The next table is unmistakable, with its dish, allergy note and both actions together, and the firing order, holds and stations follow in a sensible order. The error state is the strongest part. The band turns dark under a red banner, statuses change from \"Ready\" to \"Was ready\", every section is stamped \"As of 19:38\", and the release buttons lock along with firing while the intercom stays available. The sturdy grotesque and heat-lamp amber suit a pass without looking neon. Originality is good but not exceptional, because the layout is a large coloured band over rows and the domain comes mostly from the content and the course strip. The findings are small and none would cause a false fire. The saved evidence does not record whether the buttons are natively disabled, so this verdict also depends on the suite verifier passing its action check.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

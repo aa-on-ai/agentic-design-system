@@ -1,0 +1,56 @@
+{
+  "slug": "greenhouse-irrigation",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.5,
+    "originality": 8,
+    "craft": 8.2,
+    "functionality": 8.2
+  },
+  "weightedScore": 8.24,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "copy truthfulness, Zone 7",
+      "issue": "The Zone 7 note says \"Moisture comes from the slab probe and is still good.\" It means the reading can be trusted, but it can be read as the moisture being fine. Zone 7 is at 58%, which is 2 points under the target.",
+      "evidence": "rendered/default-1280x800.png, rendered/default-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "copy, run count",
+      "issue": "\"Eight runs since 07:10 gave 3.1 litres per m²\" is the one number that cannot be matched to the rest of the page. The upcoming runs are 80 minutes apart, and at that spacing only five would fit between 07:10 and now. Eight fit only if the morning runs were about 53 minutes apart or closer, which the page does not say.",
+      "evidence": "rendered/default-1280x800.png, rendered/default-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "loading, placeholder bars",
+      "issue": "The loading bars sit on the real moisture scale beside the labelled target band, and all eight end at exactly 46%. Bar length means moisture on this chart, so at a glance the placeholders look like eight zones well below target.",
+      "evidence": "rendered/loading-1280x800.png, rendered/loading-390x844.png"
+    },
+    {
+      "severity": "minor",
+      "row": "chart legend",
+      "issue": "Nothing explains the pale bar segment or the hatching, and the hatching changes meaning. In default it is the gap left after the run, so Zone 7 has none. In error it is the gap at the last reading, so Zone 7 gains a patch although its reading is the same 58%.",
+      "evidence": "rendered/default-1280x800.png, rendered/error-1280x800.png"
+    },
+    {
+      "severity": "minor",
+      "row": "error, age of readings",
+      "issue": "The error state never shows the current time or how old the readings are. \"at 13:41\" is repeated on all eight rows and in two other places, but the user has to work out how stale that is and how long is left before the 14:20 run.",
+      "evidence": "rendered/error-1280x800.png, rendered/error-390x844.png"
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "No revision is required. If you polish it, say that the Zone 7 reading is reliable instead of \"still good\", explain or drop the eight-run total, make the loading bars full width or otherwise unlike data, add a short key and keep one meaning for the hatching, and replace the repeated \"at 13:41\" labels with the age of the readings and the time left before the run.",
+  "rationale": "The page opens with the answer, that Zone 4 is drying out, then gives the reason, both actions and the person to call. The run order and zone moisture share one chart, so the next run, the driest zone, the target and the exceptions can be read in a single pass, and all of it fits one desktop screen. The error state is calm and exact. It says what still happens, turns the bars into dated readings, drops the forecasts it can no longer make and gives the user a job to do by hand. The humanist sans is warm and clear, and the deep green suits the setting, although green is the expected choice for a glasshouse. The findings concern small ambiguities in copy and chart, and none would lead to a wrong schedule change. The saved evidence does not record whether the buttons are natively disabled, so this verdict also depends on the suite verifier passing its action check.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

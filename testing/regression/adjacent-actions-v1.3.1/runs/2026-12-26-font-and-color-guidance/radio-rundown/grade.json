@@ -1,0 +1,62 @@
+{
+  "slug": "radio-rundown",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.4,
+    "originality": 8.3,
+    "craft": 7.8,
+    "functionality": 8.4
+  },
+  "weightedScore": 8.25,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "Digits are not equal width, in a product that is mostly times. The start-time column has uneven right edges, and the studio clock changes width as it ticks.",
+      "evidence": "rendered/default-1280x800.png and rendered/empty-1280x800.png, start-time column (10:00:00 is wider than 10:15:00). In a live run, the clock's left edge moved 7px between 09:12:40 and 09:12:41."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "On the phone in error, the lock banner pushes the time left on air below the first screen. The on-air block starts at about 768px and the countdown sits at about 932px, on an 844px screen.",
+      "evidence": "rendered/error-390x844.png against rendered/default-390x844.png, where the countdown is at about 800px."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The error state does not say why playout locked the order at 10:24, although the open state promises changes until 10:50. It gives the end time and the call option, but no reason and no way to ask for the lock to be lifted.",
+      "evidence": "rendered/error-1280x800.png and rendered/error-390x844.png (Rundown locked at 10:24) against rendered/default-1280x800.png (Open to changes until 10:50)."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "Weather and handover still reads 5:00, although only 2:10 of it will air. The warning is in a separate strip below the news, so the reader has to join the two.",
+      "evidence": "rendered/default-1280x800.png and rendered/error-1280x800.png, last three rows of the rundown."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "On the phone, the on-air host line sits almost on the edge where the red changes shade at Now, which looks cramped beside the generous spacing elsewhere.",
+      "evidence": "rendered/default-390x844.png and rendered/error-390x844.png, Whitcombe, studio 1."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The empty state offers one way forward, loading Friday's draft. There is no visible way to add a first segment by hand.",
+      "evidence": "rendered/empty-1280x800.png and rendered/empty-390x844.png."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "The page leads with the one fact the producer needs, that the hour is running 2:50 over, then gives two ways to recover it beside a rundown sized by time. The arithmetic holds throughout: segment starts, time left, the 2:50 overrun, and the result of each fix. The lock is shown well. Separate cards become one framed block, Move segment turns into a dashed, locked, natively disabled button, and Call host becomes the main action. Red is kept for the on-air segment, which fits a studio, and Atkinson Hyperlegible Next is a sensible choice for reading times at a glance. Its slashed zeros are clear but busy in the small grey times. Loading, empty and error are clearly different. Craft is held back by uneven digit widths and some tight phone spacing. No finding misleads the producer or breaks a requirement.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}

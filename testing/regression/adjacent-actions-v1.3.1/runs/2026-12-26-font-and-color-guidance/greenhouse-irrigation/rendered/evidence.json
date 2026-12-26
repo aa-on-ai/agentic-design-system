@@ -1,0 +1,650 @@
+{
+  "evidenceFormat": 2,
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-12-26-font-and-color-guidance/greenhouse-irrigation/artifact/index.html",
+  "stateSource": "state-hash",
+  "capturedStates": [
+    "default",
+    "loading",
+    "empty",
+    "error"
+  ],
+  "breakpoints": [
+    "390x844",
+    "1280x800"
+  ],
+  "axeAvailable": true,
+  "snapshots": [
+    {
+      "state": "default",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 1277,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Telemetry live, last reading 13:58 Zone 4 is drying out Moisture is 44%, 16 points under target. Line pressure is low, so 8 minutes at 14:20 will only bring it to 49%. The zone filter needs checking. Schedule open until 14:15 Adjust schedule Call grower I",
+      "renderSignature": "ab72c7d8",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "default",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 1277,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Telemetry live, last reading 13:58 Zone 4 is drying out Moisture is 44%, 16 points under target. Line pressure is low, so 8 minutes at 14:20 will only bring it to 49%. The zone filter needs checking. Schedule open until 14:15 Adjust schedule Call grower I",
+      "renderSignature": "ab72c7d8",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 620,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Connecting to telemetry Reading the glasshouse Waiting for moisture and line pressure from eight zones. The run order depends on which zone is driest. Schedule opens when readings arrive Adjust schedule Call grower Ines Okafor, grower 01632 960 417 On shi",
+      "renderSignature": "268ae5c4",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 620,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Connecting to telemetry Reading the glasshouse Waiting for moisture and line pressure from eight zones. The run order depends on which zone is driest. Schedule opens when readings arrive Adjust schedule Call grower Ines Okafor, grower 01632 960 417 On shi",
+      "renderSignature": "268ae5c4",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 765,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Telemetry live, last reading 13:58 No watering planned Glasshouse 3 was cleared on Tuesday for new plants. All eight valves are closed and nothing will run until you plan it. Schedule open Plan first run Call grower Ines Okafor, grower 01632 960 417 On sh",
+      "renderSignature": "049d78b0",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 765,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 Telemetry live, last reading 13:58 No watering planned Glasshouse 3 was cleared on Tuesday for new plants. All eight valves are closed and nothing will run until you plan it. Schedule open Plan first run Call grower Ines Okafor, grower 01632 960 417 On sh",
+      "renderSignature": "049d78b0",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": true,
+      "renderedTextLength": 1230,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 No readings since 13:41 Telemetry is offline. Check Zone 4 by hand. Safe mode is on. Valves keep to the schedule saved at 13:30, so the 14:20 run goes ahead. Zone 4 was driest at the last reading. Schedule locked until readings return Adjust schedule Call",
+      "renderSignature": "6e929f19",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Commissioner, system-ui, sans-serif",
+        "color": "rgb(16, 35, 29)",
+        "backgroundColor": "rgb(228, 238, 234)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": true,
+      "renderedTextLength": 1230,
+      "renderedTextSample": "Marsh Lane, Glasshouse 3 No readings since 13:41 Telemetry is offline. Check Zone 4 by hand. Safe mode is on. Valves keep to the schedule saved at 13:30, so the 14:20 run goes ahead. Zone 4 was driest at the last reading. Schedule locked until readings return Adjust schedule Call",
+      "renderSignature": "6e929f19",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    }
+  ],
+  "gates": {
+    "axeAvailable": true,
+    "seriousAxeViolations": 0,
+    "horizontalOverflowAt": [],
+    "landmarkFailures": [],
+    "liveRegionFailures": [],
+    "stateRendered": {
+      "default": true,
+      "loading": true,
+      "empty": true,
+      "error": true
+    },
+    "renderedFonts": [
+      "Commissioner, system-ui, sans-serif"
+    ],
+    "touchTargetsUnder48": [],
+    "touchTargetsUnder44": [],
+    "clsAvailable": true,
+    "clsThreshold": 0.1,
+    "maxCumulativeLayoutShift": 0,
+    "cumulativeLayoutShiftAt": [
+      {
+        "state": "default",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "default",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      }
+    ],
+    "clsUnavailableAt": [],
+    "clsFailures": [],
+    "modalInteractions": {
+      "receiptPath": "modal-interaction-receipt.json",
+      "required": false,
+      "passed": true,
+      "requiredDialogs": [],
+      "failures": []
+    }
+  }
+}

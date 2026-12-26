@@ -1,0 +1,650 @@
+{
+  "evidenceFormat": 2,
+  "url": "file://<repo>/testing/regression/adjacent-actions-v1.3.1/runs/2026-12-26-font-and-color-guidance/pawprint/artifact/index.html",
+  "stateSource": "state-hash",
+  "capturedStates": [
+    "default",
+    "loading",
+    "empty",
+    "error"
+  ],
+  "breakpoints": [
+    "390x844",
+    "1280x800"
+  ],
+  "axeAvailable": true,
+  "snapshots": [
+    {
+      "state": "default",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 1318,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:40 am 18 walks today. 5 finished, 3 out now, 9 to go and 1 without a walker. Do next 12:30 in 50 min Biscuit and Olive have no walker Priya went home sick at 10:55. Theo is the only walker free then, and finishes at 12:15 on Hill Rise, ",
+      "renderSignature": "b4d29ca7",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "default",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "default-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 1484,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:40 am 18 walks today. 5 finished, 3 out now, 9 to go and 1 without a walker. Do next 12:30 in 50 min Biscuit and Olive have no walker Priya went home sick at 10:55. Theo is the only walker free then, and finishes at 12:15 on Hill Rise, ",
+      "renderSignature": "27d7f4b9",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 444,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:40 am 4 walkers on shift, walks still loading Loading Saturday's walks Walkers and shifts are in. Bookings, door codes and dog notes come next, then you can add a new walk. Checking for risks Schedule Walkers Priya Home sick Fern Hill S",
+      "renderSignature": "7ee1a6e4",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "loading",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "loading-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": false,
+      "renderedTextLength": 359,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:40 am 4 walkers on shift, walks still loading Loading Saturday's walks Walkers and shifts are in. Bookings, door codes and dog notes come next, then you can add a new walk. Checking for risks Schedule 10 am 11 am 12 pm 1 pm 2 pm 3 pm Wa",
+      "renderSignature": "551d2763",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0.00008,
+        "entryCount": 1,
+        "excludedByRecentInput": 0,
+        "largestShift": 0.00008
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 708,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 7:10 am No walks yet, 5 walkers on shift from 10:00 First shift 10:00 in 2 h 50 min Nothing is booked for today yet Last Saturday had 18 walks with these same five walkers. Copy them across and change what you need, or add walks one at a t",
+      "renderSignature": "59526608",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "empty",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "empty-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": false,
+      "alertRegion": false,
+      "renderedTextLength": 724,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 7:10 am No walks yet, 5 walkers on shift from 10:00 First shift 10:00 in 2 h 50 min Nothing is booked for today yet Last Saturday had 18 walks with these same five walkers. Copy them across and change what you need, or add walks one at a t",
+      "renderSignature": "e8c62a42",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "390x844",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-390x844.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": true,
+      "renderedTextLength": 1496,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:38 am 18 walks today. 5 finished, 3 were out, 9 to go and 1 without a walker. The schedule is read only Bookings stopped syncing at 11:38, so this is the last saved copy. New walks and walker changes are off until it reconnects. Phones ",
+      "renderSignature": "13eb7f6f",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    },
+    {
+      "state": "error",
+      "breakpoint": "1280x800",
+      "navigation": {
+        "status": 200,
+        "timedOut": false
+      },
+      "screenshot": "error-1280x800.png",
+      "horizontalOverflow": false,
+      "cumulativeLayoutShift": {
+        "supported": true,
+        "value": 0,
+        "entryCount": 0,
+        "excludedByRecentInput": 0,
+        "largestShift": 0
+      },
+      "axe": {
+        "violations": [],
+        "violationCount": 0,
+        "seriousOrCritical": 0
+      },
+      "smallTouchTargets": [],
+      "body": {
+        "fontFamily": "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "color": "rgb(31, 40, 26)",
+        "backgroundColor": "rgb(238, 240, 231)",
+        "visible": true
+      },
+      "landmarks": {
+        "main": true,
+        "nav": false,
+        "header": true,
+        "footer": false
+      },
+      "statusRegion": true,
+      "alertRegion": true,
+      "renderedTextLength": 1662,
+      "renderedTextSample": "Pawprint New walk Saturday, December 26, 11:38 am 18 walks today. 5 finished, 3 were out, 9 to go and 1 without a walker. The schedule is read only Bookings stopped syncing at 11:38, so this is the last saved copy. New walks and walker changes are off until it reconnects. Phones ",
+      "renderSignature": "fcc26793",
+      "probe": {},
+      "visualFoundation": {
+        "enforcement": "report-only",
+        "roundedSingleEdgeBorders": [],
+        "oneEdgeShadowCandidates": [],
+        "forcedUppercase": [],
+        "typographyCandidates": [],
+        "symbolOnlyControls": [],
+        "statusDotCandidates": [],
+        "dividerCount": 0,
+        "colonTextCandidates": [],
+        "emDashTextCandidates": [],
+        "dotGlyphCandidates": []
+      },
+      "interactionDiagnostics": {
+        "enforcement": "modal-blocking",
+        "hoverEnforcement": "report-only",
+        "modalContract": {
+          "status": "not_present",
+          "declaredCount": 0,
+          "declaredIds": [],
+          "visibleCount": 0,
+          "reason": "no aria-modal surface was present in the captured state",
+          "surfaces": [],
+          "openedByGenericTrigger": false
+        },
+        "ungatedHoverMotion": []
+      }
+    }
+  ],
+  "gates": {
+    "axeAvailable": true,
+    "seriousAxeViolations": 0,
+    "horizontalOverflowAt": [],
+    "landmarkFailures": [],
+    "liveRegionFailures": [],
+    "stateRendered": {
+      "default": true,
+      "loading": true,
+      "empty": true,
+      "error": true
+    },
+    "renderedFonts": [
+      "Rubik, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    ],
+    "touchTargetsUnder48": [],
+    "touchTargetsUnder44": [],
+    "clsAvailable": true,
+    "clsThreshold": 0.1,
+    "maxCumulativeLayoutShift": 0.00008,
+    "cumulativeLayoutShiftAt": [
+      {
+        "state": "default",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "default",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "loading",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "empty",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0.00008,
+        "entryCount": 1
+      },
+      {
+        "state": "empty",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "390x844",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      },
+      {
+        "state": "error",
+        "breakpoint": "1280x800",
+        "supported": true,
+        "value": 0,
+        "entryCount": 0
+      }
+    ],
+    "clsUnavailableAt": [],
+    "clsFailures": [],
+    "modalInteractions": {
+      "receiptPath": "modal-interaction-receipt.json",
+      "required": false,
+      "passed": true,
+      "requiredDialogs": [],
+      "failures": []
+    }
+  }
+}

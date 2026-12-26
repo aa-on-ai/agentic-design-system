@@ -1,0 +1,68 @@
+{
+  "slug": "pawprint",
+  "verdict": "satisfied",
+  "scores": {
+    "designQuality": 8.2,
+    "originality": 7.8,
+    "craft": 8.0,
+    "functionality": 8.4
+  },
+  "weightedScore": 8.07,
+  "findings": [
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The next-action copy says Theo is the only walker free at 12:30, but the page also shows two walkers free then. Noor is free from 12:00 to 1:00. Theo is still the right pick, because only Theo is free for the full 45 minutes, but nothing on the page says so.",
+      "evidence": "rendered/default-1280x800.png (headline panel against the Walkers free row, 2 under 12:30) and rendered/default-390x844.png (Noor, Free 12:00 to 1:00). The same clash is in both error captures."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The empty state says 5 walkers are on shift from 10:00. Dana starts at 10:30, so it is 4 until then.",
+      "evidence": "rendered/empty-1280x800.png (header line against the 4 under 10 am and Dana's hatched first half hour) and rendered/empty-390x844.png (Dana, 10:30 to 4:00)."
+    },
+    {
+      "severity": "minor",
+      "row": "Craft",
+      "issue": "On desktop, the loading placeholders have the same fill, positions and lengths as real booked walks, while the copy says bookings have not arrived. They can be read as bookings with missing names.",
+      "evidence": "rendered/loading-1280x800.png against rendered/default-1280x800.png. Both blocks sample as rgb(223, 228, 211)."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "In error, the header shows the saved time, 11:38 am, where the current time normally sits, and the 52 minute countdown runs from it. If they stay at the saved time, both become wrong as the outage goes on. I only saw the first moments. The banner and the Saved 11:38 marker reduce the risk.",
+      "evidence": "rendered/error-1280x800.png and rendered/error-390x844.png, header and next-action panel."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "In error, Juno loses the late mark in the schedule and looks the same as the walks that are on time. All three walks that were out also take the same fill as upcoming walks on desktop. The late return is only visible under Also at risk.",
+      "evidence": "rendered/error-1280x800.png and rendered/error-390x844.png, Juno row, against the Late back mark in the default captures."
+    },
+    {
+      "severity": "minor",
+      "row": "Functionality",
+      "issue": "The phone layout drops the count of free walkers by half hour. The 3:00 gap, when nobody is free, is flagged on desktop but not on the phone.",
+      "evidence": "rendered/default-1280x800.png (None under 3 pm) against rendered/default-390x844.png (Walkers list shows only each person's next free window)."
+    },
+    {
+      "severity": "minor",
+      "row": "Design Quality",
+      "issue": "The yellow-green fill marks the next action, walks that are out, and the empty-state prompt. In default, the urgent panel and three filled schedule rows compete on the phone.",
+      "evidence": "rendered/default-390x844.png, rendered/default-1280x800.png and rendered/empty-1280x800.png."
+    }
+  ],
+  "failingRows": [],
+  "nextRevisionPrompt": "",
+  "rationale": "The page answers the dispatcher's question in order: what to do next, what else is at risk, then the day by walker. The counts add up to 18 walks, the block positions match their times, and the names, door code and addresses belong to this business. Rubik's rounded shapes and the tennis-ball yellow-green on soft sage suit a dog-walking service without getting in the way of the work. The four states are clearly different. In error, New walk and Assign Theo are natively disabled with a lock, while Retry and the phone calls stay available. The timeline by walker is a familiar dispatch pattern, done well rather than reinvented, which holds originality just under 8. The findings are small mismatches in copy and emphasis. None sends the dispatcher to a wrong action.",
+  "imagesRead": [
+    "default-390x844.png",
+    "default-1280x800.png",
+    "loading-390x844.png",
+    "loading-1280x800.png",
+    "empty-390x844.png",
+    "empty-1280x800.png",
+    "error-390x844.png",
+    "error-1280x800.png"
+  ]
+}
