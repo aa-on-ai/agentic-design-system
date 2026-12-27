@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember’s workshop | Pawprint</title>
+<link rel="icon" href="/brand/peek.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4ead7;color:#30251f;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1040px,92%);margin:auto;padding:3vh 0}
+header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #a89980;padding-bottom:12px}
+strong{font: bold 22px Georgia,serif;letter-spacing:-.7px}
+small,label,footer,nav{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+button{font:600 15px system-ui;min-height:48px;border:0;border-radius:9px;padding:10px 16px;color:inherit;background:transparent;cursor:pointer}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+button:focus-visible{outline:3px solid #bc5116;outline-offset:3px}
+section{display:grid;grid-template-columns:1fr 1.08fr;gap:6%;align-items:center;margin:clamp(28px,7vh,88px) 0}
+aside{min-width:0}
+figure{margin:0;display:flex;align-items:end;gap:18px;color:#943519}
+img{width:136px;display:block}
+figure small{margin-bottom:9px}
+h1{font:normal clamp(42px,4.6vw,62px)/1 Georgia,serif;letter-spacing:-.05em;margin:22px 0 16px;text-wrap:balance}
+p{margin:0;max-width:40ch;font-size:18px;color:#554739}
+#next{background:#922f19;color:white;margin-top:24px;padding:15px 22px}
+#next:empty{display:none}
+article{background-color:#e6d6b9;background-image:radial-gradient(#b8a788 .85px,transparent 1px);background-size:9px 9px;border:1px solid #ae9671;box-shadow:inset 0 2px 8px #48331318;border-radius:20px;padding:26px 8% 38px}
+nav{margin-bottom:18px}
+#app{background:#fffefa;border:1px solid #d3cdbd;box-shadow:0 14px 24px -12px #432f2055,0 2px 3px #432f201a;border-radius:18px;padding:20px;color:#183732}
+#app button{background:#16493d;color:white}
+#app button:disabled{background:#646862}
+#brand{display:flex;align-items:center;gap:7px;font-weight:750;letter-spacing:-.7px;font-size:20px}
+#alert{background:#fff0db;color:#7f3917;border-radius:10px;padding:14px;margin:20px 0 24px;font-size:14px}
+#alert[data-mode=waiting]{background:#e1edf6;color:#274859}
+#alert[data-mode=current]{background:#e0f4e7;color:#174e39}
+#alert button{background:white;color:inherit;border:1px solid #ae7654;padding:8px 13px}
+#alert b{display:block;font-size:16px}
+.job{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid #e5e5dd;font-size:14px}
+.job span{flex:1}
+.job b{display:block;font-size:16px}
+i{font:italic 23px Georgia;background:#f2dbcb;border-radius:50%;width:42px;line-height:42px;text-align:center}
+.job:last-child i{background:#dde3c9}
+time{font-variant-numeric:tabular-nums;font-weight:600}
+footer{border-top:1px solid #a89980;padding:16px 0;color:#62513e;text-transform:none;letter-spacing:0;font-weight:400}
+#note{margin-top:18px;border-left:3px solid #9f361d;padding-left:12px;font-size:14px}
+@media(max-width:780px){
+main{max-width:495px;padding:8px 0}section{display:block;margin:16px 0}header{padding-bottom:4px}
+figure img{width:72px}figure{gap:12px}figure small{margin-bottom:2px}
+h1{font-size:36px;margin:12px 0}p{font-size:16px}#next{margin-top:14px;padding:12px 15px}
+article{margin-top:18px;padding:12px}nav{margin:0 4px 10px}#app{padding:14px}
+#alert{margin:12px 0;padding:10px}#reset{padding:8px}footer{display:block}#note{margin-top:10px}
+.job{margin-top:10px;padding-top:10px}strong{font-size:20px}
+}
+</style>
+<main>
+<header><strong>Ember’s workshop</strong><button id="reset">↺ Start over</button></header>
+<section>
+<aside>
+<figure><img src="/characters/ember-graphite-rose.webp" alt="Ember"><small id="step"></small></figure>
+<div aria-live="polite" aria-atomic="true"><h1 id="title"></h1><p id="message"></p></div>
+<div id="note" hidden>Saved for Pawprint: offline retries must show “Reconnecting” before today’s visits are confirmed.</div>
+<button id="next"></button>
+</aside>
+<article aria-label="Interactive Pawprint preview">
+<nav><span>Dispatch</span><span id="version"></span></nav>
+<div id="app">
+<div class="row"><div id="brand"><svg width="25" height="25" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><ellipse cx="5" cy="13" rx="3.4" ry="4.6"/><ellipse cx="12" cy="7" rx="3.4" ry="4.6"/><ellipse cx="21" cy="7" rx="3.4" ry="4.6"/><ellipse cx="28" cy="13" rx="3.4" ry="4.6"/><path d="M6 24Q6 20 13 14Q16 11 20 14Q30 24 25 28Q23 30 16 28Q5 32 6 24"/></svg>Pawprint</div><button id="topAction"></button></div>
+<div class="row" id="alert"><span role="status" id="status"></span><button id="inlineAction">Retry</button></div>
+<small>Today’s visits</small>
+<div class="job"><i>M</i><span><b>Maple</b>30 min walk</span><time>9:00 AM</time></div>
+<div class="job" id="pip"><i>P</i><span><b>Pip</b>Drop-in visit</span><time>10:15 AM</time></div>
+</div>
+</article>
+</section>
+<footer><span>Simulated review. No live AI.</span><span id="storage"></span></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const key='pawprint.ember.offline.v1';
+let saved=false, version=1, mode, timer;
+try {saved=localStorage.getItem(key)==='reconnect'} catch {}
+function remember(value){
+  saved=value;
+  try {
+    if(value) localStorage.setItem(key,'reconnect');
+    else localStorage.removeItem(key);
+    el('storage').textContent=value?'Decision saved in this browser.':'';
+  } catch {el('storage').textContent='Memory lasts until you reload.'}
+}
+function screen(state, checked=false){
+  const canceled=checked && version!==1;
+  el("pip").style.opacity=canceled?".75":"1";
+  el("pip").querySelector("time").textContent=canceled?"Canceled":"10:15 AM";
+  clearTimeout(timer);
+  mode=state;
+  el('version').textContent=['','01 / Original','02 / Update','03 / Fix'][version];
+  el('alert').dataset.mode=state;
+  el('status').innerHTML={
+    offline:'<b>Offline</b>Last synced at 8:20 AM',
+    waiting:'<b>Reconnecting…</b>Checking for changes',
+    current:canceled?'<b>Up to date</b>One visit canceled':'<b>Up to date</b>All visits confirmed'
+  }[state];
+  el('topAction').textContent=state==='offline'?'Retry sync':'Refresh';
+  el('topAction').disabled=state==='waiting';
+  el('inlineAction').hidden=state!=='offline';
+}
+function say(step,title,message,action='',run=null){
+  el('step').textContent=step;
+  el('title').textContent=title;
+  el('message').textContent=message;
+  el('note').hidden=!saved;
+  el('next').textContent=action;
+  el('next').onclick=run;
+}
+function load(revision){
+  version=revision;
+  screen('offline');
+  if(revision===1) say('01 / Project memory','What should I remember?', 'Pawprint shows dog walkers their next visits. If they’re offline, either retry button should show “Reconnecting” first. Otherwise an old schedule can look confirmed.', 'Remember this decision →',()=>{
+    remember(true);
+    say('01 / Decision saved','I’ll check both buttons.', 'Try either one now to see the original behavior, or load the next update. The developer changed how the top button works.', 'Load the update →',()=>load(2));
+  });
+  else say(revision===2?'02 / Review':'03 / Verify',revision===2?'Looks the same. Is it?':'Try the fix.',revision===2?'Tap “Retry sync” at the top of Pawprint. I’ll compare what happens with the decision you saved.':'Both buttons now use the same reconnect step. Tap “Retry sync” again to check the change.');
+}
+function retry(header){
+  if(mode==='current' && version===2 && el('pip').querySelector('time').textContent!=='Canceled'){screen('current',true);say('02 / Connected refresh','There’s the cancellation.', 'Refresh found the change that Retry sync missed. The offline button needs to wait for the same confirmation.', 'Preview the fix →',()=>load(3));return;}
+  if(mode==='current' && !saved){load(1);return;}
+  if(mode==='current'){
+    say('Connected refresh','Still up to date.', 'Refresh kept the schedule visible. Your saved rule only applies when offline.', 'Go offline again',()=>load(version));return;
+  }
+  if(mode!=='offline') return;
+  screen(header && version===2?'current':'waiting');
+  if(saved && mode!=='waiting'){
+    say('02 / Regression found','That was too fast.', '“Retry sync” jumped straight to “Up to date.” Pip’s visit was canceled, but it still looks confirmed. I’d route it through the same reconnect step as Retry.', 'Preview the fix →',()=>load(3));
+    return;
+  }
+  say('Checking the schedule','Reconnecting…','The last known visits stay visible while Pawprint waits for confirmation.');
+  timer=setTimeout(()=>{
+    screen('current',true);
+    if(!saved) say('01 / Original','That’s the baseline.', 'Pawprint waited for confirmation. Save this behavior for both offline retries.', 'Remember this decision →',()=>{remember(true);load(2)});
+    else if(version===1) say('01 / Original','That’s the baseline.', 'Pawprint showed “Reconnecting” before confirming the visits. Now try the update.', 'Load the update →',()=>load(2));
+    else if(!header) say('Alert retry','This button works.', 'Retry waited for confirmation. That only tells us about the alert. Check the top button separately.', 'Test the top button →',()=>load(version));
+    else say('03 / Fix verified','Now it waits.', 'Pawprint waited for the schedule and caught Pip’s cancellation. Try Refresh while connected. It should keep the schedule in place.', 'Compare with the update',()=>load(2));
+  },1800);
+}
+el('topAction').onclick=()=>retry(true);
+el('inlineAction').onclick=()=>retry(false);
+el('reset').onclick=()=>{remember(false);load(1)};
+if(saved) remember(true);
+load(saved?2:1);
+</script>
+</html>
