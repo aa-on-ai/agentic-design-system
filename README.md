@@ -23,6 +23,18 @@ Coding agents can make a screen quickly. Agentic Design System helps them unders
 
 ADS is a repo-local skill pack. Your agent does the work; you keep the final say. It is not a hosted design agent, a component library, or a UI generator.
 
+## Does it make better screens?
+
+Not clearly, with a current model.
+
+When I started ADS in early 2026, coding agents made generic screens and skipped basics like empty and error states. In my first small test, with GPT-5.4 and three briefs, the ADS version scored higher every time. Part of that score came from ADS's own checks.
+
+I kept updating it as new models came out, and tested it again in December 2026 with a current Claude model: 24 briefs, 288 builds, with ADS always on or not installed. AI judges compared them blind and picked the ADS version 54% of the time, too close to call. ADS builds cost about 36% more. No person has judged those pages.
+
+The test also showed ADS pages were plainer and rarely loaded a real typeface, so I rewrote that guidance.
+
+My read is that current models now do much of what I used to have to spell out. So I no longer keep ADS on by default, and I'd suggest the same: **call it when you want it**, for example to review a screen.
+
 ## Start with one screen
 
 ### 1. Install ADS
